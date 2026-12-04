@@ -1,0 +1,4259 @@
+{ 
+  "Absol" : { "E4 Sidney | ORAS " : { 
+          "ability" : "Super Luck",
+          "index" : "610000000177",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 52,
+          "moves" : [ 
+              "Aerial Ace",
+              "Night Slash",
+              "Psycho Cut",
+              "Slash"
+            ],
+          "nature" : "Hasty"
+        } },
+  "Aggron" : { "Champion Steven | ORAS " : { 
+          "ability" : "Sturdy",
+          "index" : "610000000195",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 57,
+          "moves" : [ 
+              "Stone Edge",
+              "Earthquake",
+              "Iron Tail",
+              "Dragon Claw"
+            ],
+          "nature" : "Timid"
+        } },
+  "Altaria" : { 
+      "E4 Drake | ORAS (1) " : { 
+          "ability" : "Natural Cure",
+          "index" : "610000000188",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 53,
+          "moves" : [ 
+              "Aerial Ace",
+              "Cotton Guard",
+              "Dragon Pulse",
+              "Moonblast"
+            ],
+          "nature" : "Serious"
+        },
+      "Leader Winona | ORAS " : { 
+          "ability" : "Natural Cure",
+          "index" : "610000000103",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 35,
+          "moves" : [ 
+              "Earthquake",
+              "Dragon Breath",
+              "Cotton Guard",
+              "Roost"
+            ],
+          "nature" : "Rash"
+        },
+      "Wally 2 | VR | ORAS " : { 
+          "ability" : "Natural Cure",
+          "index" : "610000000168",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 46,
+          "moves" : [ 
+              "Aerial Ace",
+              "Safeguard",
+              "Dragon Pulse",
+              "Cotton Guard"
+            ],
+          "nature" : "Brave"
+        }
+    },
+  "Armaldo" : { "Champion Steven | ORAS " : { 
+          "ability" : "Battle Armor",
+          "index" : "610000000197",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 57,
+          "moves" : [ 
+              "X-Scissor",
+              "Rock Blast",
+              "Metal Claw",
+              "Crush Claw"
+            ],
+          "nature" : "Jolly"
+        } },
+  "Aron" : { "Poke Maniac Steve | ORAS " : { 
+          "ability" : "Sturdy",
+          "index" : "610000000050",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 23,
+          "moves" : [ 
+              "Rock Tomb",
+              "Protect",
+              "Roar",
+              "Iron Head"
+            ],
+          "nature" : "Naive"
+        } },
+  "Bagon" : { "Ace Trainer Wilton | ORAS " : { 
+          "ability" : "Rock Head",
+          "index" : "610000000046",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 20,
+          "moves" : [ 
+              "Leer",
+              "Bite",
+              "Dragon Breath",
+              "Headbutt"
+            ],
+          "nature" : "Brave"
+        } },
+  "Banette" : { 
+      "E4 Phoebe | ORAS (1) " : { 
+          "ability" : "Insomnia",
+          "index" : "610000000180",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 51,
+          "moves" : [ 
+              "Shadow Ball",
+              "Grudge",
+              "Toxic",
+              "Psychic"
+            ],
+          "nature" : "Hasty"
+        },
+      "E4 Phoebe | ORAS (2) " : { 
+          "ability" : "Insomnia",
+          "index" : "610000000181",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 51,
+          "moves" : [ 
+              "Shadow Ball",
+              "Spite",
+              "Will-O-Wisp",
+              "Feint Attack"
+            ],
+          "nature" : "Hasty"
+        }
+    },
+  "Blaziken" : { "Rival 4 | Treecko | Lilycove City | ORAS " : { 
+          "ability" : "Blaze",
+          "index" : "610000000129",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 39,
+          "moves" : [ 
+              "Quick Attack",
+              "Bulk Up",
+              "Blaze Kick",
+              "Focus Energy"
+            ],
+          "nature" : "Brave"
+        } },
+  "Breloom" : { 
+      "Rival 4 | Torchic | Lilycove City | ORAS " : { 
+          "ability" : "Effect Spore",
+          "index" : "610000000135",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Counter",
+              "Mach Punch",
+              "Force Palm",
+              "Mind Reader"
+            ],
+          "nature" : "Docile"
+        },
+      "Rival 4 | Treecko | Lilycove City | ORAS " : { 
+          "ability" : "Effect Spore",
+          "index" : "610000000130",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Counter",
+              "Mach Punch",
+              "Force Palm",
+              "Mind Reader"
+            ],
+          "nature" : "Hasty"
+        }
+    },
+  "Cacturne" : { "E4 Sidney | ORAS " : { 
+          "ability" : "Sand Veil",
+          "index" : "610000000175",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 50,
+          "moves" : [ 
+              "Leech Seed",
+              "Payback",
+              "Needle Arm",
+              "Spiky Shield"
+            ],
+          "nature" : "Modest"
+        } },
+  "Camerupt" : { 
+      "Courtney 1 | Southern Island | Double | OR " : { 
+          "ability" : "Solid Rock",
+          "index" : "610000000081",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Lava Plume",
+              "Earth Power",
+              "Curse",
+              "Take Down"
+            ],
+          "nature" : "Sassy"
+        },
+      "Courtney 2 | Mt Pyre | OR " : { 
+          "ability" : "Solid Rock",
+          "index" : "610000000111",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 38,
+          "moves" : [ 
+              "Earth Power",
+              "Curse",
+              "Take Down",
+              "Rock Slide"
+            ],
+          "nature" : "Gentle"
+        },
+      "Courtney 3 | Magma Hideout | OR " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000139",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 39,
+          "moves" : [ 
+              "Curse",
+              "Take Down",
+              "Rock Slide",
+              "Yawn"
+            ],
+          "nature" : "Gentle"
+        },
+      "Maxie 1 | Mt Chimney | OR " : { 
+          "ability" : "Solid Rock",
+          "index" : "610000000062",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 27,
+          "moves" : [ 
+              "Flame Burst",
+              "Amnesia",
+              "Lava Plume",
+              "Earth Power"
+            ],
+          "nature" : "Jolly"
+        },
+      "Maxie 2 | Seafloor Cavern | OR " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000151",
+          "item" : "Cameruptite",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 43,
+          "moves" : [ 
+              "Curse",
+              "Take Down",
+              "Rock Slide",
+              "Yawn"
+            ],
+          "nature" : "Rash"
+        },
+      "Tabitha 3 | Weather Institute | OR " : { 
+          "ability" : "Solid Rock",
+          "index" : "610000000086",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 32,
+          "moves" : [ 
+              "Lava Plume",
+              "Earth Power",
+              "Curse",
+              "Take Down"
+            ],
+          "nature" : "Bashful"
+        }
+    },
+  "Carvanha" : { 
+      "A Grunt 1 | Museum | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000022",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 16,
+          "moves" : [ 
+              "Assurance",
+              "Aqua Jet",
+              "Rage",
+              "Focus Energy"
+            ],
+          "nature" : "Relaxed"
+        },
+      "A Grunt 2 | Aqua Hideout | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000141",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Aqua Jet",
+              "Assurance",
+              "Screech",
+              "Swagger"
+            ],
+          "nature" : "Bashful"
+        },
+      "A Grunt 2 | Mt Pyre | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000113",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Aqua Jet",
+              "Assurance",
+              "Screech",
+              "Swagger"
+            ],
+          "nature" : "Bold"
+        },
+      "A Grunt 2 | Museum | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000024",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 14,
+          "moves" : [ 
+              "Assurance",
+              "Aqua Jet",
+              "Rage",
+              "Focus Energy"
+            ],
+          "nature" : "Calm"
+        },
+      "A Grunt 2 | Slateport Harbor | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000122",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Aqua Jet",
+              "Assurance",
+              "Screech",
+              "Swagger"
+            ],
+          "nature" : "Relaxed"
+        },
+      "A Grunt 2 | Weather Institute | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000090",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Aqua Jet",
+              "Assurance",
+              "Screech",
+              "Swagger"
+            ],
+          "nature" : "Jolly"
+        },
+      "Shelly 1 | Meteor Falls | Double | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000056",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 23,
+          "moves" : [ 
+              "Aqua Jet",
+              "Assurance",
+              "Screech",
+              "Swagger"
+            ],
+          "nature" : "Hardy"
+        },
+      "Shelly 2 | Mt Chimney | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000067",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 24,
+          "moves" : [ 
+              "Aqua Jet",
+              "Assurance",
+              "Screech",
+              "Swagger"
+            ],
+          "nature" : "Mild"
+        }
+    },
+  "Claydol" : { "Champion Steven | ORAS " : { 
+          "ability" : "Levitate",
+          "index" : "610000000196",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 57,
+          "moves" : [ 
+              "Reflect",
+              "Light Screen",
+              "Extrasensory",
+              "Earth Power"
+            ],
+          "nature" : "Relaxed"
+        } },
+  "Combusken" : { 
+      "Rival 2 | Treecko | R110 | ORAS " : { 
+          "ability" : "Blaze",
+          "index" : "610000000031",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 20,
+          "moves" : [ 
+              "Sand Attack",
+              "Peck",
+              "Double Kick",
+              "Flame Charge"
+            ],
+          "nature" : "Rash"
+        },
+      "Rival 3 | Treecko | R119 | ORAS " : { 
+          "ability" : "Blaze",
+          "index" : "610000000097",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Double Kick",
+              "Flame Charge",
+              "Quick Attack",
+              "Bulk Up"
+            ],
+          "nature" : "Serious"
+        }
+    },
+  "Cradily" : { "Champion Steven | ORAS " : { 
+          "ability" : "Suction Cups",
+          "index" : "610000000194",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 57,
+          "moves" : [ 
+              "Giga Drain",
+              "Ancient Power",
+              "Sludge Bomb",
+              "Confuse Ray"
+            ],
+          "nature" : "Relaxed"
+        } },
+  "Crobat" : { 
+      "Archie 2 | Seafloor Cavern | AS " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000156",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 41,
+          "moves" : [ 
+              "Poison Fang",
+              "Mean Look",
+              "Acrobatics",
+              "Haze"
+            ],
+          "nature" : "Gentle"
+        },
+      "Maxie 2 | Seafloor Cavern | OR " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000150",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 41,
+          "moves" : [ 
+              "Poison Fang",
+              "Mean Look",
+              "Acrobatics",
+              "Haze"
+            ],
+          "nature" : "Sassy"
+        }
+    },
+  "Delcatty" : { 
+      "Ace Trainer Mary | ORAS " : { 
+          "ability" : "Cute Charm",
+          "index" : "610000000075",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Fake Out",
+              "Sing",
+              "Attract",
+              "Double Slap"
+            ],
+          "nature" : "Hardy"
+        },
+      "Wally 2 | VR | ORAS " : { 
+          "ability" : "Cute Charm",
+          "index" : "610000000171",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 46,
+          "moves" : [ 
+              "Sing",
+              "Disarming Voice",
+              "Charm",
+              "Feint Attack"
+            ],
+          "nature" : "Calm"
+        }
+    },
+  "Dusclops" : { "E4 Phoebe | ORAS (1) " : { 
+          "ability" : "Pressure",
+          "index" : "610000000178",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 51,
+          "moves" : [ 
+              "Shadow Punch",
+              "Confuse Ray",
+              "Curse",
+              "Future Sight"
+            ],
+          "nature" : "Rash"
+        } },
+  "Dusknoir" : { "E4 Phoebe | ORAS (1) " : { 
+          "ability" : "Pressure",
+          "index" : "610000000182",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 53,
+          "moves" : [ 
+              "Hex",
+              "Fire Punch",
+              "Ice Punch",
+              "Thunder Punch"
+            ],
+          "nature" : "Bold"
+        } },
+  "Electrike" : { 
+      "Ace Trainer Wilton | ORAS " : { 
+          "ability" : "Static",
+          "index" : "610000000045",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 20,
+          "moves" : [ 
+              "Quick Attack",
+              "Spark",
+              "Odor Sleuth",
+              "Thunder Fang"
+            ],
+          "nature" : "Careful"
+        },
+      "Guitarist Kirk | ORAS " : { 
+          "ability" : "Lightning Rod",
+          "index" : "610000000038",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 16,
+          "moves" : [ 
+              "Volt Switch",
+              "Quick Attack",
+              "Odor Sleuth",
+              "No Move"
+            ],
+          "nature" : "Sassy"
+        },
+      "Youngster Ben | ORAS " : { 
+          "ability" : "Lightning Rod",
+          "index" : "610000000039",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 17,
+          "moves" : [ 
+              "Odor Sleuth",
+              "Spark",
+              "Tackle",
+              "No Move"
+            ],
+          "nature" : "Quiet"
+        },
+      "Youngster Neal | ORAS " : { 
+          "ability" : "Lightning Rod",
+          "index" : "610000000049",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 19,
+          "moves" : [ 
+              "Quick Attack",
+              "Spark",
+              "Odor Sleuth",
+              "Thunder Fang"
+            ],
+          "nature" : "Gentle"
+        }
+    },
+  "Flygon" : { 
+      "E4 Drake | ORAS (1) " : { 
+          "ability" : "Levitate",
+          "index" : "610000000189",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 53,
+          "moves" : [ 
+              "Flamethrower",
+              "Boomburst",
+              "Dragon Pulse",
+              "Screech"
+            ],
+          "nature" : "Brave"
+        },
+      "E4 Drake | ORAS (2) " : { 
+          "ability" : "Levitate",
+          "index" : "610000000190",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 53,
+          "moves" : [ 
+              "Earthquake",
+              "Dragon Claw",
+              "Rock Slide",
+              "Supersonic"
+            ],
+          "nature" : "Brave"
+        }
+    },
+  "Froslass" : { 
+      "Ace Trainer Hope | ORAS " : { 
+          "ability" : "Snow Cloak",
+          "index" : "610000000163",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 47,
+          "moves" : [ 
+              "Confuse Ray",
+              "Wake-Up Slap",
+              "Captivate",
+              "Shadow Ball"
+            ],
+          "nature" : "Serious"
+        },
+      "E4 Glacia | ORAS (1) " : { 
+          "ability" : "Snow Cloak",
+          "index" : "610000000184",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 52,
+          "moves" : [ 
+              "Confuse Ray",
+              "Blizzard",
+              "Hail",
+              "Ominous Wind"
+            ],
+          "nature" : "Sassy"
+        },
+      "E4 Glacia | ORAS (2) " : { 
+          "ability" : "Snow Cloak",
+          "index" : "610000000185",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 52,
+          "moves" : [ 
+              "Draining Kiss",
+              "Blizzard",
+              "Hail",
+              "Shadow Ball"
+            ],
+          "nature" : "Sassy"
+        }
+    },
+  "Gallade" : { "Wally 2 | VR | ORAS " : { 
+          "ability" : "Steadfast",
+          "index" : "610000000172",
+          "item" : "Galladite",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 48,
+          "moves" : [ 
+              "Psycho Cut",
+              "Close Combat",
+              "Slash",
+              "Swords Dance"
+            ],
+          "nature" : "Gentle"
+        } },
+  "Geodude" : { 
+      "Hiker Clark | ORAS (1) " : { 
+          "ability" : "Rock Head",
+          "index" : "610000000009",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 8,
+          "moves" : [ 
+              "Tackle",
+              "Defense Curl",
+              "Mud Sport",
+              "Rock Polish"
+            ],
+          "nature" : "Adamant"
+        },
+      "Hiker Clark | ORAS (2) " : { 
+          "ability" : "Sturdy",
+          "index" : "610000000010",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 10,
+          "moves" : [ 
+              "Defense Curl",
+              "Mud Sport",
+              "Rock Polish",
+              "Rollout"
+            ],
+          "nature" : "Impish"
+        },
+      "Leader Roxanne | ORAS " : { 
+          "ability" : "Sturdy",
+          "index" : "610000000007",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 12,
+          "moves" : [ 
+              "Tackle",
+              "Defense Curl",
+              "Rock Throw",
+              "No Move"
+            ],
+          "nature" : "Mild"
+        },
+      "Schoolkid Georgia | ORAS " : { 
+          "ability" : "Rock Head",
+          "index" : "610000000006",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 10,
+          "moves" : [ 
+              "Tackle",
+              "Rock Throw",
+              "No Move",
+              "No Move"
+            ],
+          "nature" : "Modest"
+        }
+    },
+  "Glalie" : { 
+      "E4 Glacia | ORAS (1) " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000183",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 52,
+          "moves" : [ 
+              "Light Screen",
+              "Ice Shard",
+              "Hail",
+              "Crunch"
+            ],
+          "nature" : "Impish"
+        },
+      "E4 Glacia | ORAS (2) " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000187",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 52,
+          "moves" : [ 
+              "Protect",
+              "Ice Shard",
+              "Hail",
+              "Freeze-Dry"
+            ],
+          "nature" : "Impish"
+        }
+    },
+  "Golbat" : { 
+      "A Grunt 2 | Slateport Harbor | AS " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000123",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Air Cutter",
+              "Swift",
+              "Poison Fang",
+              "Mean Look"
+            ],
+          "nature" : "Lonely"
+        },
+      "A Grunt 3 | Mt Pyre | AS " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000116",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Air Cutter",
+              "Swift",
+              "Poison Fang",
+              "Mean Look"
+            ],
+          "nature" : "Jolly"
+        },
+      "Archie 1 | Mt Chimney | AS " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000070",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 25,
+          "moves" : [ 
+              "Wing Attack",
+              "Confuse Ray",
+              "Air Cutter",
+              "Swift"
+            ],
+          "nature" : "Bashful"
+        },
+      "M Grunt 2 | Slateport Harbor | OR " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000120",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Air Cutter",
+              "Swift",
+              "Poison Fang",
+              "Mean Look"
+            ],
+          "nature" : "Quirky"
+        },
+      "M Grunt 3 | Mt Pyre | OR " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000110",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Air Cutter",
+              "Swift",
+              "Poison Fang",
+              "Mean Look"
+            ],
+          "nature" : "Brave"
+        },
+      "Maxie 1 | Mt Chimney | OR " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000063",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 25,
+          "moves" : [ 
+              "Wing Attack",
+              "Confuse Ray",
+              "Air Cutter",
+              "Swift"
+            ],
+          "nature" : "Gentle"
+        }
+    },
+  "Grimer" : { 
+      "A Grunt 1 | Mt Pyre | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000112",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 36,
+          "moves" : [ 
+              "Sludge Bomb",
+              "Mud Bomb",
+              "Fling",
+              "Minimize"
+            ],
+          "nature" : "Calm"
+        },
+      "A Grunt 1 | Weather Institute | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000089",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 30,
+          "moves" : [ 
+              "Sludge Bomb",
+              "Mud Bomb",
+              "Fling",
+              "Minimize"
+            ],
+          "nature" : "Adamant"
+        },
+      "A Grunt | Mt Chimney | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000065",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 22,
+          "moves" : [ 
+              "Disable",
+              "Mud Bomb",
+              "Sludge",
+              "Minimize"
+            ],
+          "nature" : "Gentle"
+        },
+      "Matt 1 | Southern Island | Double | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000088",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 29,
+          "moves" : [ 
+              "Sludge Bomb",
+              "Mud Bomb",
+              "Fling",
+              "Minimize"
+            ],
+          "nature" : "Hardy"
+        },
+      "Shelly 1 | Meteor Falls | Double | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000054",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 23,
+          "moves" : [ 
+              "Disable",
+              "Mud Bomb",
+              "Sludge",
+              "Minimize"
+            ],
+          "nature" : "Hardy"
+        },
+      "Shelly 2 | Mt Chimney | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000066",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 24,
+          "moves" : [ 
+              "Disable",
+              "Mud Bomb",
+              "Sludge",
+              "Minimize"
+            ],
+          "nature" : "Bashful"
+        }
+    },
+  "Grovyle" : { 
+      "Rival 2 | Mudkip | R110 | ORAS " : { 
+          "ability" : "Overgrow",
+          "index" : "610000000028",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 20,
+          "moves" : [ 
+              "Quick Attack",
+              "Mega Drain",
+              "Fury Cutter",
+              "Pursuit"
+            ],
+          "nature" : "Rash"
+        },
+      "Rival 3 | Mudkip | R119 | ORAS " : { 
+          "ability" : "Overgrow",
+          "index" : "610000000094",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Pursuit",
+              "Leaf Blade",
+              "Agility",
+              "Slam"
+            ],
+          "nature" : "Serious"
+        }
+    },
+  "Hitmontop" : { "Expert Bryn | ORAS " : { 
+          "ability" : "Technician",
+          "index" : "610000000164",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 45,
+          "moves" : [ 
+              "Counter",
+              "Feint",
+              "Agility",
+              "Gyro Ball"
+            ],
+          "nature" : "Hardy"
+        } },
+  "Kingdra" : { "E4 Drake | ORAS (1) " : { 
+          "ability" : "Sniper",
+          "index" : "610000000192",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 53,
+          "moves" : [ 
+              "Dragon Pulse",
+              "Surf",
+              "Yawn",
+              "Ice Beam"
+            ],
+          "nature" : "Quiet"
+        } },
+  "Koffing" : { 
+      "Courtney 1 | Southern Island | Double | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000082",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 29,
+          "moves" : [ 
+              "Sludge",
+              "Self-Destruct",
+              "Haze",
+              "Gyro Ball"
+            ],
+          "nature" : "Hardy"
+        },
+      "M Grunt 1 | Mt Pyre | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000106",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 36,
+          "moves" : [ 
+              "Self-Destruct",
+              "Haze",
+              "Gyro Ball",
+              "Sludge Bomb"
+            ],
+          "nature" : "Serious"
+        },
+      "M Grunt 1 | Weather Institute | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000083",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 30,
+          "moves" : [ 
+              "Sludge",
+              "Self-Destruct",
+              "Haze",
+              "Gyro Ball"
+            ],
+          "nature" : "Serious"
+        },
+      "M Grunt | Mt Chimney | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000058",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 22,
+          "moves" : [ 
+              "Smokescreen",
+              "Assurance",
+              "Clear Smog",
+              "Sludge"
+            ],
+          "nature" : "Brave"
+        },
+      "Tabitha 1 | Meteor Falls | Double | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000051",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 24,
+          "moves" : [ 
+              "Assurance",
+              "Clear Smog",
+              "Sludge",
+              "Self-Destruct"
+            ],
+          "nature" : "Hardy"
+        },
+      "Tabitha 2 | Mt Chimney | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000059",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 24,
+          "moves" : [ 
+              "Assurance",
+              "Clear Smog",
+              "Sludge",
+              "Self-Destruct"
+            ],
+          "nature" : "Timid"
+        }
+    },
+  "Linoone" : { "Ace Trainer George | ORAS " : { 
+          "ability" : "Gluttony",
+          "index" : "610000000076",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Mud Sport",
+              "Fury Swipes",
+              "Covet",
+              "Bestow"
+            ],
+          "nature" : "Sassy"
+        } },
+  "Lunatone" : { "Liza and Tate | ORAS " : { 
+          "ability" : "Levitate",
+          "index" : "610000000144",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 45,
+          "moves" : [ 
+              "Light Screen",
+              "Psychic",
+              "Hypnosis",
+              "Calm Mind"
+            ],
+          "nature" : "Relaxed"
+        } },
+  "Luvdisc" : { "Leader Wallace | ORAS " : { 
+          "ability" : "Swift Swim",
+          "index" : "610000000158",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 44,
+          "moves" : [ 
+              "Water Pulse",
+              "Attract",
+              "Sweet Kiss",
+              "Draining Kiss"
+            ],
+          "nature" : "Hasty"
+        } },
+  "Machop" : { 
+      "Battle Girl Tessa | ORAS " : { 
+          "ability" : "No Guard",
+          "index" : "610000000016",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 11,
+          "moves" : [ 
+              "Leer",
+              "Focus Energy",
+              "Karate Chop",
+              "Foresight"
+            ],
+          "nature" : "Jolly"
+        },
+      "HIDEKI | ORAS " : { 
+          "ability" : "No Guard",
+          "index" : "610000000014",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 13,
+          "moves" : [ 
+              "Focus Energy",
+              "Karate Chop",
+              "Foresight",
+              "Low Sweep"
+            ],
+          "nature" : "Bold"
+        },
+      "Leader Brawly | ORAS " : { 
+          "ability" : "Guts",
+          "index" : "610000000017",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 14,
+          "moves" : [ 
+              "Leer",
+              "Karate Chop",
+              "Seismic Toss",
+              "Bulk Up"
+            ],
+          "nature" : "Adamant"
+        }
+    },
+  "Magcargo" : { 
+      "Rival 4 | Mudkip | Lilycove City | ORAS " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000126",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Flame Burst",
+              "Rock Slide",
+              "Lava Plume",
+              "Amnesia"
+            ],
+          "nature" : "Hasty"
+        },
+      "Rival 4 | Torchic | Lilycove City | ORAS " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000134",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Flame Burst",
+              "Rock Slide",
+              "Lava Plume",
+              "Amnesia"
+            ],
+          "nature" : "Hasty"
+        }
+    },
+  "Magnemite" : { 
+      "Guitarist Kirk | ORAS " : { 
+          "ability" : "Magnet Pull",
+          "index" : "610000000037",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 16,
+          "moves" : [ 
+              "Thunder Wave",
+              "Volt Switch",
+              "Tackle",
+              "No Move"
+            ],
+          "nature" : "Bold"
+        },
+      "Leader Wattson | ORAS " : { 
+          "ability" : "Sturdy",
+          "index" : "610000000042",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 19,
+          "moves" : [ 
+              "Thunder Wave",
+              "Tackle",
+              "Volt Switch",
+              "No Move"
+            ],
+          "nature" : "Brave"
+        }
+    },
+  "Magneton" : { 
+      "Leader Wattson | ORAS " : { 
+          "ability" : "Magnet Pull",
+          "index" : "610000000043",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 21,
+          "moves" : [ 
+              "Supersonic",
+              "Magnet Bomb",
+              "Volt Switch",
+              "No Move"
+            ],
+          "nature" : "Naive"
+        },
+      "Wally 2 | VR | ORAS " : { 
+          "ability" : "Sturdy",
+          "index" : "610000000170",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 46,
+          "moves" : [ 
+              "Screech",
+              "Discharge",
+              "Tri Attack",
+              "Flash Cannon"
+            ],
+          "nature" : "Naive"
+        }
+    },
+  "Makuhita" : { 
+      "Ace Trainer Wilton | ORAS " : { 
+          "ability" : "Thick Fat",
+          "index" : "610000000047",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 20,
+          "moves" : [ 
+              "Fake Out",
+              "Force Palm",
+              "Whirlwind",
+              "Knock Off"
+            ],
+          "nature" : "Brave"
+        },
+      "Leader Brawly | ORAS " : { 
+          "ability" : "Guts",
+          "index" : "610000000018",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 16,
+          "moves" : [ 
+              "Arm Thrust",
+              "Knock Off",
+              "Sand Attack",
+              "Bulk Up"
+            ],
+          "nature" : "Hardy"
+        }
+    },
+  "Marshtomp" : { 
+      "Rival 2 | Torchic | R110 | ORAS " : { 
+          "ability" : "Torrent",
+          "index" : "610000000034",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 20,
+          "moves" : [ 
+              "Mud Slap",
+              "Foresight",
+              "Mud Bomb",
+              "Bide"
+            ],
+          "nature" : "Rash"
+        },
+      "Rival 3 | Torchic | R119 | ORAS " : { 
+          "ability" : "Torrent",
+          "index" : "610000000100",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Bide",
+              "Mud Bomb",
+              "Rock Slide",
+              "Protect"
+            ],
+          "nature" : "Serious"
+        }
+    },
+  "Mawile" : { "Ace Trainer Edgar | ORAS " : { 
+          "ability" : "Hyper Cutter",
+          "index" : "610000000166",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 47,
+          "moves" : [ 
+              "Stockpile",
+              "Swallow",
+              "Spit Up",
+              "Iron Head"
+            ],
+          "nature" : "Serious"
+        } },
+  "Meditite" : { 
+      "Battle Girl Laura | ORAS " : { 
+          "ability" : "Pure Power",
+          "index" : "610000000013",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 13,
+          "moves" : [ 
+              "Meditate",
+              "Confusion",
+              "Detect",
+              "Endure"
+            ],
+          "nature" : "Lax"
+        },
+      "Battle Girl Tessa | ORAS " : { 
+          "ability" : "Pure Power",
+          "index" : "610000000015",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 11,
+          "moves" : [ 
+              "Bide",
+              "Meditate",
+              "Confusion",
+              "Detect"
+            ],
+          "nature" : "Hasty"
+        }
+    },
+  "Metagross" : { "Champion Steven | ORAS " : { 
+          "ability" : "Clear Body",
+          "index" : "610000000198",
+          "item" : "Metagrossite",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 59,
+          "moves" : [ 
+              "Bullet Punch",
+              "Zen Headbutt",
+              "Meteor Mash",
+              "Giga Impact"
+            ],
+          "nature" : "Impish"
+        } },
+  "Mightyena" : { 
+      "A Grunt 1 | Aqua Hideout | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000140",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Assurance",
+              "Scary Face",
+              "Embargo",
+              "Taunt"
+            ],
+          "nature" : "Mild"
+        },
+      "A Grunt 1 | Seafloor Cavern | AS " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000152",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 38,
+          "moves" : [ 
+              "Assurance",
+              "Scary Face",
+              "Embargo",
+              "Taunt"
+            ],
+          "nature" : "Modest"
+        },
+      "A Grunt 1 | Slateport Harbor | AS " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000121",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 36,
+          "moves" : [ 
+              "Assurance",
+              "Scary Face",
+              "Embargo",
+              "Taunt"
+            ],
+          "nature" : "Quiet"
+        },
+      "A Grunt 2 | Mt Pyre | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000114",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 35,
+          "moves" : [ 
+              "Swagger",
+              "Assurance",
+              "Scary Face",
+              "Embargo"
+            ],
+          "nature" : "Relaxed"
+        },
+      "A Grunt 2 | Weather Institute | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000091",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Snarl",
+              "Swagger",
+              "Assurance",
+              "Scary Face"
+            ],
+          "nature" : "Careful"
+        },
+      "A Grunt 3 | Mt Pyre | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000115",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Swagger",
+              "Assurance",
+              "Scary Face",
+              "Embargo"
+            ],
+          "nature" : "Relaxed"
+        },
+      "Archie 1 | Mt Chimney | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000068",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 25,
+          "moves" : [ 
+              "Roar",
+              "Snarl",
+              "Swagger",
+              "Assurance"
+            ],
+          "nature" : "Impish"
+        },
+      "Archie 2 | Seafloor Cavern | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000154",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 41,
+          "moves" : [ 
+              "Scary Face",
+              "Embargo",
+              "Taunt",
+              "Take Down"
+            ],
+          "nature" : "Careful"
+        },
+      "E4 Sidney | ORAS " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000173",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 50,
+          "moves" : [ 
+              "Swagger",
+              "Take Down",
+              "Sucker Punch",
+              "Crunch"
+            ],
+          "nature" : "Modest"
+        },
+      "M Grunt 1  | Magma Hideout | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000136",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Assurance",
+              "Scary Face",
+              "Embargo",
+              "Taunt"
+            ],
+          "nature" : "Hasty"
+        },
+      "M Grunt 1 | Seafloor Cavern | OR " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000146",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 38,
+          "moves" : [ 
+              "Assurance",
+              "Scary Face",
+              "Embargo",
+              "Taunt"
+            ],
+          "nature" : "Quirky"
+        },
+      "M Grunt 1 | Slateport Harbor | OR " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000118",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 36,
+          "moves" : [ 
+              "Assurance",
+              "Scary Face",
+              "Embargo",
+              "Taunt"
+            ],
+          "nature" : "Careful"
+        },
+      "M Grunt 2 | Mt Pyre | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000108",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 35,
+          "moves" : [ 
+              "Swagger",
+              "Assurance",
+              "Scary Face",
+              "Embargo"
+            ],
+          "nature" : "Rash"
+        },
+      "M Grunt 2 | Weather Institute | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000085",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Snarl",
+              "Swagger",
+              "Assurance",
+              "Scary Face"
+            ],
+          "nature" : "Serious"
+        },
+      "M Grunt 3 | Mt Pyre | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000109",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Swagger",
+              "Assurance",
+              "Scary Face",
+              "Embargo"
+            ],
+          "nature" : "Docile"
+        },
+      "Maxie 1 | Mt Chimney | OR " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000061",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 25,
+          "moves" : [ 
+              "Roar",
+              "Snarl",
+              "Swagger",
+              "Assurance"
+            ],
+          "nature" : "Calm"
+        },
+      "Maxie 2 | Seafloor Cavern | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000148",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 41,
+          "moves" : [ 
+              "Scary Face",
+              "Embargo",
+              "Taunt",
+              "Take Down"
+            ],
+          "nature" : "Mild"
+        },
+      "Shelly 1 | Meteor Falls | Double | AS " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000055",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 23,
+          "moves" : [ 
+              "Odor Sleuth",
+              "Roar",
+              "Snarl",
+              "Swagger"
+            ],
+          "nature" : "Adamant"
+        },
+      "Tabitha 1 | Meteor Falls | Double | OR " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000052",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 23,
+          "moves" : [ 
+              "Odor Sleuth",
+              "Roar",
+              "Snarl",
+              "Swagger"
+            ],
+          "nature" : "Hardy"
+        }
+    },
+  "Milotic" : { "Leader Wallace | ORAS " : { 
+          "ability" : "Marvel Scale",
+          "index" : "610000000159",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 46,
+          "moves" : [ 
+              "Hydro Pump",
+              "Disarming Voice",
+              "Recover",
+              "Ice Beam"
+            ],
+          "nature" : "Bold"
+        } },
+  "Minun" : { "Poke Fan Isabel | ORAS " : { 
+          "ability" : "Minus",
+          "index" : "610000000026",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 15,
+          "moves" : [ 
+              "Helping Hand",
+              "Spark",
+              "Encore",
+              "Switcheroo"
+            ],
+          "nature" : "Naive"
+        } },
+  "Mudkip" : { "Rival 1 | Torchic | R103 | ORAS " : { 
+          "ability" : "Torrent",
+          "index" : "610000000002",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 5,
+          "moves" : [ 
+              "Tackle",
+              "No Move",
+              "No Move",
+              "No Move"
+            ],
+          "nature" : "Hardy"
+        } },
+  "Muk" : { 
+      "A Grunt 1 | Seafloor Cavern | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000153",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 40,
+          "moves" : [ 
+              "Mud Bomb",
+              "Fling",
+              "Sludge Bomb",
+              "Minimize"
+            ],
+          "nature" : "Serious"
+        },
+      "Archie 2 | Seafloor Cavern | AS " : { 
+          "ability" : "Stench",
+          "index" : "610000000155",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 41,
+          "moves" : [ 
+              "Sludge Wave",
+              "Screech",
+              "Venom Drench",
+              "Gunk Shot"
+            ],
+          "nature" : "Timid"
+        }
+    },
+  "Nosepass" : { "Leader Roxanne | ORAS " : { 
+          "ability" : "Magnet Pull",
+          "index" : "610000000008",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 14,
+          "moves" : [ 
+              "Tackle",
+              "Harden",
+              "Rock Tomb",
+              "No Move"
+            ],
+          "nature" : "Docile"
+        } },
+  "Numel" : { 
+      "Kindler Andy | ORAS " : { 
+          "ability" : "Oblivious",
+          "index" : "610000000071",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 25,
+          "moves" : [ 
+              "Overheat",
+              "Earth Power",
+              "No Move",
+              "No Move"
+            ],
+          "nature" : "Hasty"
+        },
+      "Leader Flannery | ORAS " : { 
+          "ability" : "Simple",
+          "index" : "610000000073",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 26,
+          "moves" : [ 
+              "Earth Power",
+              "Lava Plume",
+              "Amnesia",
+              "Sunny Day"
+            ],
+          "nature" : "Rash"
+        },
+      "M Grunt 1 | Museum | OR " : { 
+          "ability" : "Simple",
+          "index" : "610000000019",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 16,
+          "moves" : [ 
+              "Ember",
+              "Focus Energy",
+              "Magnitude",
+              "Flame Burst"
+            ],
+          "nature" : "Quirky"
+        },
+      "M Grunt 2  | Magma Hideout | OR " : { 
+          "ability" : "Simple",
+          "index" : "610000000137",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Earth Power",
+              "Curse",
+              "Take Down",
+              "Yawn"
+            ],
+          "nature" : "Quiet"
+        },
+      "M Grunt 2 | Mt Pyre | OR " : { 
+          "ability" : "Simple",
+          "index" : "610000000107",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Lava Plume",
+              "Earth Power",
+              "Curse",
+              "Take Down"
+            ],
+          "nature" : "Quiet"
+        },
+      "M Grunt 2 | Museum | OR " : { 
+          "ability" : "Oblivious",
+          "index" : "610000000021",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 14,
+          "moves" : [ 
+              "Tackle",
+              "Ember",
+              "Focus Energy",
+              "Magnitude"
+            ],
+          "nature" : "Quiet"
+        },
+      "M Grunt 2 | Slateport Harbor | OR " : { 
+          "ability" : "Simple",
+          "index" : "610000000119",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 34,
+          "moves" : [ 
+              "Lava Plume",
+              "Earth Power",
+              "Curse",
+              "Take Down"
+            ],
+          "nature" : "Gentle"
+        },
+      "M Grunt 2 | Weather Institute | OR " : { 
+          "ability" : "Simple",
+          "index" : "610000000084",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Flame Burst",
+              "Amnesia",
+              "Lava Plume",
+              "Earth Power"
+            ],
+          "nature" : "Timid"
+        },
+      "Tabitha 1 | Meteor Falls | Double | OR " : { 
+          "ability" : "Oblivious",
+          "index" : "610000000053",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 24,
+          "moves" : [ 
+              "Magnitude",
+              "Flame Burst",
+              "Amnesia",
+              "Lava Plume"
+            ],
+          "nature" : "Hardy"
+        },
+      "Tabitha 2 | Mt Chimney | OR " : { 
+          "ability" : "Oblivious",
+          "index" : "610000000060",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 24,
+          "moves" : [ 
+              "Magnitude",
+              "Flame Burst",
+              "Amnesia",
+              "Lava Plume"
+            ],
+          "nature" : "Careful"
+        }
+    },
+  "Pelipper" : { "Leader Winona | ORAS " : { 
+          "ability" : "Keen Eye",
+          "index" : "610000000104",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Water Pulse",
+              "Roost",
+              "Protect",
+              "Aerial Ace"
+            ],
+          "nature" : "Careful"
+        } },
+  "Plusle" : { "Poke Fan Isabel | ORAS " : { 
+          "ability" : "Plus",
+          "index" : "610000000025",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 15,
+          "moves" : [ 
+              "Helping Hand",
+              "Spark",
+              "Encore",
+              "Bestow"
+            ],
+          "nature" : "Quiet"
+        } },
+  "Poochyena" : { 
+      "A Grunt 3 | Aqua Hideout | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000142",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Sand Attack",
+              "Bite",
+              "Odor Sleuth",
+              "Roar"
+            ],
+          "nature" : "Gentle"
+        },
+      "A Grunt | Mt Chimney | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000064",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 22,
+          "moves" : [ 
+              "Odor Sleuth",
+              "Roar",
+              "Swagger",
+              "Assurance"
+            ],
+          "nature" : "Mild"
+        },
+      "Aqua Grunt | Petalburg Woods | AS " : { 
+          "ability" : "Run Away",
+          "index" : "610000000005",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 9,
+          "moves" : [ 
+              "Tackle",
+              "Growl",
+              "Sand Attack",
+              "No Move"
+            ],
+          "nature" : "Lonely"
+        },
+      "Aqua Grunt | Rusturf Tunnel | AS " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000012",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 13,
+          "moves" : [ 
+              "Howl",
+              "Sand Attack",
+              "Bite",
+              "Odor Sleuth"
+            ],
+          "nature" : "Adamant"
+        },
+      "M Grunt 3  | Magma Hideout | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000138",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Sand Attack",
+              "Bite",
+              "Odor Sleuth",
+              "Roar"
+            ],
+          "nature" : "Hasty"
+        },
+      "M Grunt | Mt Chimney | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000057",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 22,
+          "moves" : [ 
+              "Odor Sleuth",
+              "Roar",
+              "Swagger",
+              "Assurance"
+            ],
+          "nature" : "Hardy"
+        },
+      "Magma Grunt | Petalburg Woods | OR " : { 
+          "ability" : "Run Away",
+          "index" : "610000000004",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 9,
+          "moves" : [ 
+              "Tackle",
+              "Growl",
+              "Sand Attack",
+              "No Move"
+            ],
+          "nature" : "Mild"
+        },
+      "Magma Grunt | Rusturf Tunnel | OR " : { 
+          "ability" : "Quick Feet",
+          "index" : "610000000011",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 13,
+          "moves" : [ 
+              "Howl",
+              "Sand Attack",
+              "Bite",
+              "Odor Sleuth"
+            ],
+          "nature" : "Jolly"
+        }
+    },
+  "Ralts" : { "Wally 1 | Mauville City | ORAS " : { 
+          "ability" : "Synchronize",
+          "index" : "610000000036",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 17,
+          "moves" : [ 
+              "Teleport",
+              "Disarming Voice",
+              "Lucky Chant",
+              "Magical Leaf"
+            ],
+          "nature" : "Relaxed"
+        } },
+  "Roselia" : { "Wally 2 | VR | ORAS " : { 
+          "ability" : "Poison Point",
+          "index" : "610000000169",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 46,
+          "moves" : [ 
+              "Synthesis",
+              "Leech Seed",
+              "Petal Blizzard",
+              "Toxic"
+            ],
+          "nature" : "Hasty"
+        } },
+  "Sableye" : { "E4 Phoebe | ORAS (1) " : { 
+          "ability" : "Prankster",
+          "index" : "610000000179",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 51,
+          "moves" : [ 
+              "Shadow Claw",
+              "Foul Play",
+              "Power Gem",
+              "Fake Out"
+            ],
+          "nature" : "Serious"
+        } },
+  "Salamence" : { "E4 Drake | ORAS (1) " : { 
+          "ability" : "Intimidate",
+          "index" : "610000000191",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 55,
+          "moves" : [ 
+              "Dragon Rush",
+              "Zen Headbutt",
+              "Crunch",
+              "Thunder Fang"
+            ],
+          "nature" : "Rash"
+        } },
+  "Sawk" : { "Expert Theodore | ORAS " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000167",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 47,
+          "moves" : [ 
+              "Bulk Up",
+              "Retaliate",
+              "Endure",
+              "Quick Guard"
+            ],
+          "nature" : "Bold"
+        } },
+  "Sceptile" : { "Rival 4 | Mudkip | Lilycove City | ORAS " : { 
+          "ability" : "Overgrow",
+          "index" : "610000000125",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 39,
+          "moves" : [ 
+              "Agility",
+              "Slam",
+              "Dual Chop",
+              "Detect"
+            ],
+          "nature" : "Brave"
+        } },
+  "Seaking" : { "Leader Wallace | ORAS " : { 
+          "ability" : "Swift Swim",
+          "index" : "610000000162",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 44,
+          "moves" : [ 
+              "Aqua Ring",
+              "Rain Dance",
+              "Waterfall",
+              "Horn Drill"
+            ],
+          "nature" : "Jolly"
+        } },
+  "Sealeo" : { "Leader Wallace | ORAS " : { 
+          "ability" : "Thick Fat",
+          "index" : "610000000161",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 44,
+          "moves" : [ 
+              "Encore",
+              "Body Slam",
+              "Aurora Beam",
+              "Waterfall"
+            ],
+          "nature" : "Rash"
+        } },
+  "Sharpedo" : { 
+      "Archie 1 | Mt Chimney | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000069",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 27,
+          "moves" : [ 
+              "Assurance",
+              "Screech",
+              "Swagger",
+              "Ice Fang"
+            ],
+          "nature" : "Bashful"
+        },
+      "Archie 2 | Seafloor Cavern | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000157",
+          "item" : "Sharpedonite",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 43,
+          "moves" : [ 
+              "Scary Face",
+              "Slash",
+              "Poison Fang",
+              "Crunch"
+            ],
+          "nature" : "Hasty"
+        },
+      "E4 Sidney | ORAS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000176",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 50,
+          "moves" : [ 
+              "Crunch",
+              "Poison Fang",
+              "Aqua Jet",
+              "Slash"
+            ],
+          "nature" : "Lonely"
+        },
+      "Matt 1 | Southern Island | Double | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000087",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Slash",
+              "Screech",
+              "Swagger",
+              "Ice Fang"
+            ],
+          "nature" : "Timid"
+        },
+      "Matt 2 | Mt Pyre | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000117",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 38,
+          "moves" : [ 
+              "Ice Fang",
+              "Scary Face",
+              "Slash",
+              "Poison Fang"
+            ],
+          "nature" : "Mild"
+        },
+      "Matt 3 | Aqua Hideout | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000143",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 39,
+          "moves" : [ 
+              "Ice Fang",
+              "Scary Face",
+              "Slash",
+              "Poison Fang"
+            ],
+          "nature" : "Naive"
+        },
+      "Shelly 3 | Weather Institute | AS " : { 
+          "ability" : "Rough Skin",
+          "index" : "610000000092",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 32,
+          "moves" : [ 
+              "Slash",
+              "Scary Face",
+              "Swagger",
+              "Ice Fang"
+            ],
+          "nature" : "Impish"
+        }
+    },
+  "Shiftry" : { "E4 Sidney | ORAS " : { 
+          "ability" : "Chlorophyll",
+          "index" : "610000000174",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 50,
+          "moves" : [ 
+              "Fake Out",
+              "Feint Attack",
+              "Extrasensory",
+              "Leaf Blade"
+            ],
+          "nature" : "Bashful"
+        } },
+  "Shroomish" : { 
+      "Rival 2 | Torchic | R110 | ORAS " : { 
+          "ability" : "Effect Spore",
+          "index" : "610000000035",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Stun Spore",
+              "Leech Seed",
+              "Mega Drain",
+              "Headbutt"
+            ],
+          "nature" : "Hardy"
+        },
+      "Rival 2 | Treecko | R110 | ORAS " : { 
+          "ability" : "Effect Spore",
+          "index" : "610000000030",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Stun Spore",
+              "Leech Seed",
+              "Mega Drain",
+              "Headbutt"
+            ],
+          "nature" : "Hasty"
+        },
+      "Rival 3 | Torchic | R119 | ORAS " : { 
+          "ability" : "Effect Spore",
+          "index" : "610000000101",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Poison Powder",
+              "Worry Seed",
+              "Giga Drain",
+              "Growth"
+            ],
+          "nature" : "Impish"
+        },
+      "Rival 3 | Treecko | R119 | ORAS " : { 
+          "ability" : "Effect Spore",
+          "index" : "610000000096",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Poison Powder",
+              "Worry Seed",
+              "Giga Drain",
+              "Growth"
+            ],
+          "nature" : "Sassy"
+        }
+    },
+  "Skarmory" : { 
+      "Champion Steven | ORAS " : { 
+          "ability" : "Sturdy",
+          "index" : "610000000193",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 57,
+          "moves" : [ 
+              "Toxic",
+              "Aerial Ace",
+              "Spikes",
+              "Steel Wing"
+            ],
+          "nature" : "Impish"
+        },
+      "Leader Winona | ORAS " : { 
+          "ability" : "Keen Eye",
+          "index" : "610000000105",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Sand Attack",
+              "Air Cutter",
+              "Steel Wing",
+              "Aerial Ace"
+            ],
+          "nature" : "Sassy"
+        }
+    },
+  "Slaking" : { 
+      "Leader Norman | ORAS (1) " : { 
+          "ability" : "Truant",
+          "index" : "610000000078",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Encore",
+              "Retaliate",
+              "Yawn",
+              "Feint Attack"
+            ],
+          "nature" : "Rash"
+        },
+      "Leader Norman | ORAS (2) " : { 
+          "ability" : "Truant",
+          "index" : "610000000080",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 30,
+          "moves" : [ 
+              "Chip Away",
+              "Swagger",
+              "Retaliate",
+              "Feint Attack"
+            ],
+          "nature" : "Careful"
+        }
+    },
+  "Slugma" : { 
+      "Leader Flannery | ORAS " : { 
+          "ability" : "Flame Body",
+          "index" : "610000000072",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 26,
+          "moves" : [ 
+              "Overheat",
+              "Rock Throw",
+              "Light Screen",
+              "Sunny Day"
+            ],
+          "nature" : "Quirky"
+        },
+      "Rival 2 | Mudkip | R110 | ORAS " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000027",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Ember",
+              "Rock Throw",
+              "Harden",
+              "Incinerate"
+            ],
+          "nature" : "Hasty"
+        },
+      "Rival 2 | Torchic | R110 | ORAS " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000033",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Ember",
+              "Rock Throw",
+              "Harden",
+              "Incinerate"
+            ],
+          "nature" : "Hasty"
+        },
+      "Rival 3 | Mudkip | R119 | ORAS " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000093",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Clear Smog",
+              "Ancient Power",
+              "Flame Burst",
+              "Rock Slide"
+            ],
+          "nature" : "Sassy"
+        },
+      "Rival 3 | Torchic | R119 | ORAS " : { 
+          "ability" : "Magma Armor",
+          "index" : "610000000099",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Clear Smog",
+              "Ancient Power",
+              "Flame Burst",
+              "Rock Slide"
+            ],
+          "nature" : "Sassy"
+        }
+    },
+  "Solrock" : { "Liza and Tate | ORAS " : { 
+          "ability" : "Levitate",
+          "index" : "610000000145",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 16,
+              "df" : 16,
+              "hp" : 16,
+              "sa" : 16,
+              "sd" : 16,
+              "sp" : 16
+            },
+          "level" : 45,
+          "moves" : [ 
+              "Sunny Day",
+              "Rock Slide",
+              "Psychic",
+              "Solar Beam"
+            ],
+          "nature" : "Careful"
+        } },
+  "Swampert" : { "Rival 4 | Torchic | Lilycove City | ORAS " : { 
+          "ability" : "Torrent",
+          "index" : "610000000133",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 39,
+          "moves" : [ 
+              "Mud Bomb",
+              "Rock Slide",
+              "Protect",
+              "Muddy Water"
+            ],
+          "nature" : "Brave"
+        } },
+  "Swellow" : { 
+      "Leader Winona | ORAS " : { 
+          "ability" : "Guts",
+          "index" : "610000000102",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 33,
+          "moves" : [ 
+              "Quick Attack",
+              "Aerial Ace",
+              "Double Team",
+              "Endeavor"
+            ],
+          "nature" : "Sassy"
+        },
+      "Rival 4 | Mudkip | Lilycove City | ORAS " : { 
+          "ability" : "Guts",
+          "index" : "610000000124",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Double Team",
+              "Aerial Ace",
+              "Quick Guard",
+              "Agility"
+            ],
+          "nature" : "Naughty"
+        },
+      "Rival 4 | Torchic | Lilycove City | ORAS " : { 
+          "ability" : "Guts",
+          "index" : "610000000132",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Double Team",
+              "Aerial Ace",
+              "Quick Guard",
+              "Agility"
+            ],
+          "nature" : "Naughty"
+        },
+      "Rival 4 | Treecko | Lilycove City | ORAS " : { 
+          "ability" : "Guts",
+          "index" : "610000000128",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Double Team",
+              "Aerial Ace",
+              "Quick Guard",
+              "Agility"
+            ],
+          "nature" : "Naughty"
+        }
+    },
+  "Throh" : { "Expert Bryn | ORAS " : { 
+          "ability" : "Guts",
+          "index" : "610000000165",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 45,
+          "moves" : [ 
+              "Bulk Up",
+              "Circle Throw",
+              "Endure",
+              "Wide Guard"
+            ],
+          "nature" : "Naive"
+        } },
+  "Torchic" : { "Rival 1 | Treecko | R103 | ORAS " : { 
+          "ability" : "Blaze",
+          "index" : "610000000001",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 5,
+          "moves" : [ 
+              "Scratch",
+              "No Move",
+              "No Move",
+              "No Move"
+            ],
+          "nature" : "Hardy"
+        } },
+  "Torkoal" : { "Leader Flannery | ORAS " : { 
+          "ability" : "White Smoke",
+          "index" : "610000000074",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Overheat",
+              "Body Slam",
+              "Curse",
+              "Sunny Day"
+            ],
+          "nature" : "Impish"
+        } },
+  "Trapinch" : { "Youngster Neal | ORAS " : { 
+          "ability" : "Arena Trap",
+          "index" : "610000000048",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 19,
+          "moves" : [ 
+              "Bulldoze",
+              "Sand Tomb",
+              "Rock Slide",
+              "Dig"
+            ],
+          "nature" : "Serious"
+        } },
+  "Treecko" : { "Rival 1 | Mudkip | R103 | ORAS " : { 
+          "ability" : "Overgrow",
+          "index" : "610000000000",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 5,
+          "moves" : [ 
+              "Pound",
+              "No Move",
+              "No Move",
+              "No Move"
+            ],
+          "nature" : "Hardy"
+        } },
+  "Vigoroth" : { "Leader Norman | ORAS (1) " : { 
+          "ability" : "Vital Spirit",
+          "index" : "610000000079",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Fury Swipes",
+              "Feint Attack",
+              "Retaliate",
+              "Encore"
+            ],
+          "nature" : "Gentle"
+        } },
+  "Voltorb" : { 
+      "Guitarist Shawn | ORAS (1) " : { 
+          "ability" : "Static",
+          "index" : "610000000040",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 15,
+          "moves" : [ 
+              "Eerie Impulse",
+              "Spark",
+              "Rollout",
+              "Screech"
+            ],
+          "nature" : "Serious"
+        },
+      "Guitarist Shawn | ORAS (2) " : { 
+          "ability" : "Static",
+          "index" : "610000000041",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 17,
+          "moves" : [ 
+              "Spark",
+              "Rollout",
+              "Screech",
+              "Charge Beam"
+            ],
+          "nature" : "Sassy"
+        },
+      "Leader Wattson | ORAS " : { 
+          "ability" : "Soundproof",
+          "index" : "610000000044",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 19,
+          "moves" : [ 
+              "Rollout",
+              "Charge",
+              "Volt Switch",
+              "No Move"
+            ],
+          "nature" : "Quirky"
+        }
+    },
+  "Wailmer" : { 
+      "Rival 2 | Mudkip | R110 | ORAS " : { 
+          "ability" : "Water Veil",
+          "index" : "610000000029",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Water Gun",
+              "Rollout",
+              "Whirlpool",
+              "Astonish"
+            ],
+          "nature" : "Hardy"
+        },
+      "Rival 2 | Treecko | R110 | ORAS " : { 
+          "ability" : "Water Veil",
+          "index" : "610000000032",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 18,
+          "moves" : [ 
+              "Water Gun",
+              "Rollout",
+              "Whirlpool",
+              "Astonish"
+            ],
+          "nature" : "Hardy"
+        },
+      "Rival 3 | Mudkip | R119 | ORAS " : { 
+          "ability" : "Water Veil",
+          "index" : "610000000095",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Water Pulse",
+              "Mist",
+              "Brine",
+              "Rest"
+            ],
+          "nature" : "Impish"
+        },
+      "Rival 3 | Treecko | R119 | ORAS " : { 
+          "ability" : "Water Veil",
+          "index" : "610000000098",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 31,
+          "moves" : [ 
+              "Water Pulse",
+              "Mist",
+              "Brine",
+              "Rest"
+            ],
+          "nature" : "Impish"
+        }
+    },
+  "Wailord" : { 
+      "Rival 4 | Mudkip | Lilycove City | ORAS " : { 
+          "ability" : "Water Veil",
+          "index" : "610000000127",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Rest",
+              "Brine",
+              "Water Spout",
+              "Amnesia"
+            ],
+          "nature" : "Docile"
+        },
+      "Rival 4 | Treecko | Lilycove City | ORAS " : { 
+          "ability" : "Water Veil",
+          "index" : "610000000131",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 37,
+          "moves" : [ 
+              "Rest",
+              "Brine",
+              "Water Spout",
+              "Amnesia"
+            ],
+          "nature" : "Docile"
+        }
+    },
+  "Walrein" : { "E4 Glacia | ORAS (1) " : { 
+          "ability" : "Thick Fat",
+          "index" : "610000000186",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 8,
+              "df" : 8,
+              "hp" : 8,
+              "sa" : 8,
+              "sd" : 8,
+              "sp" : 8
+            },
+          "level" : 54,
+          "moves" : [ 
+              "Surf",
+              "Body Slam",
+              "Blizzard",
+              "Sheer Cold"
+            ],
+          "nature" : "Rash"
+        } },
+  "Weezing" : { 
+      "M Grunt 1 | Seafloor Cavern | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000147",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 40,
+          "moves" : [ 
+              "Haze",
+              "Double Hit",
+              "Sludge Bomb",
+              "Explosion"
+            ],
+          "nature" : "Modest"
+        },
+      "Maxie 2 | Seafloor Cavern | OR " : { 
+          "ability" : "Levitate",
+          "index" : "610000000149",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 41,
+          "moves" : [ 
+              "Haze",
+              "Double Hit",
+              "Sludge Bomb",
+              "Explosion"
+            ],
+          "nature" : "Adamant"
+        }
+    },
+  "Whiscash" : { "Leader Wallace | ORAS " : { 
+          "ability" : "Oblivious",
+          "index" : "610000000160",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 44,
+          "moves" : [ 
+              "Mud Sport",
+              "Waterfall",
+              "Zen Headbutt",
+              "Earthquake"
+            ],
+          "nature" : "Sassy"
+        } },
+  "Zangoose" : { "Ace Trainer Burke | ORAS " : { 
+          "ability" : "Immunity",
+          "index" : "610000000077",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 24,
+              "df" : 24,
+              "hp" : 24,
+              "sa" : 24,
+              "sd" : 24,
+              "sp" : 24
+            },
+          "level" : 28,
+          "moves" : [ 
+              "Hone Claws",
+              "Slash",
+              "Revenge",
+              "Crush Claw"
+            ],
+          "nature" : "Quiet"
+        } },
+  "Zigzagoon" : { "Youngster Calvin | ORAS " : { 
+          "ability" : "Pickup",
+          "index" : "610000000003",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 4,
+          "moves" : [ 
+              "Tackle",
+              "Growl",
+              "No Move",
+              "No Move"
+            ],
+          "nature" : "Mild"
+        } },
+  "Zubat" : { 
+      "A Grunt 2 | Museum | AS " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000023",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 14,
+          "moves" : [ 
+              "Supersonic",
+              "Astonish",
+              "Bite",
+              "Wing Attack"
+            ],
+          "nature" : "Impish"
+        },
+      "M Grunt 2 | Museum | OR " : { 
+          "ability" : "Inner Focus",
+          "index" : "610000000020",
+          "item" : "None",
+          "ivs" : { 
+              "at" : 0,
+              "df" : 0,
+              "hp" : 0,
+              "sa" : 0,
+              "sd" : 0,
+              "sp" : 0
+            },
+          "level" : 14,
+          "moves" : [ 
+              "Supersonic",
+              "Astonish",
+              "Bite",
+              "Wing Attack"
+            ],
+          "nature" : "Quiet"
+        }
+    }
+}
