@@ -8,9 +8,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import config
 
 
-"""TODO: Look into creating subdirectories for each pokemon game generation to store the [pokemon name]_data.json files"""
-
-
 def call_pokemon_endpoint(url):
     """
     Fetches the data for a particular Pokémon
@@ -70,12 +67,6 @@ def fetch_all_pokemon_data():
             print(f"json file for {pokemon["name"]} already exists. Skipping {pokemon["name"]}...\n")
         else:
             print(f"Fetching game data on {pokemon["name"]}...")
-
-        # # If file already exists and is not empty, skip creating file
-        # if (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json").exists()) and (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json")):
-        #     print(f"json file for {pokemon["name"]} already exists. Skipping {pokemon["name"]}...\n")
-        # else:
-        #     print(f"Fetching game data on {pokemon["name"]}...")
 
             try:
                 pokemon_data = call_pokemon_endpoint(pokemon["url"])
