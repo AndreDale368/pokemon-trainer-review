@@ -42,8 +42,5 @@ def main():
             else:
                 convert_to_json(f)
 
-        # if (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json").exists()) and (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json")):
-            # print(f"json file for {pokemon["name"]} already exists. Skipping {pokemon["name"]}...\n")
-
 if __name__ == "__main__":
     main()
