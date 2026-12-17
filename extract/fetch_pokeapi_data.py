@@ -25,6 +25,18 @@ def call_pokemon_endpoint(url):
         print(f"Failed to retrieve data {response.status_code}")
 
 
+def create_alphabet_subdirectories(root_path):
+    """
+    Creates a subdirectory in root path for each letter of the alphabet
+    """
+
+    alphabet = "abcdefghijklmnopqrstuvwxyz"
+
+    for letter in alphabet:
+        letter_path = Path(f"{root_path}/{letter}")
+        Path.mkdir(letter_path, parents=True, exist_ok=True)
+
+
 def fetch_all_pokemon_data():
     """
     Fetch the page for each Pokémon and save the raw responses. The data for each Pokémon is saved to an individual json file
@@ -42,21 +54,32 @@ def fetch_all_pokemon_data():
         print(f"Failed to retrieve data {response.status_code}")
 
     # Store raw pokemon data from pokeapi
-    Path.mkdir(Path(f"{config.POKEAPI_DIR}/pokemon/all"), parents=True, exist_ok=True)
-    Path(f"{config.POKEAPI_DIR}/pokemon/all/pokemon_data_raw.json").write_text(demjson3.encode(pokemon_names, strict = False, compactly = False, indent_amount = 2))
+    Path.mkdir(Path(f"{config.POKEAPI_DIR}/pokemon"), parents=True, exist_ok=True)
+    Path(f"{config.POKEAPI_DIR}/pokemon/pokemon_data_raw.json").write_text(demjson3.encode(pokemon_names, strict = False, compactly = False, indent_amount = 2))
+
+    # Create subdirectories to store pokemon data. 
+    # Each subdirectory contains data for all pokemon that start with the given letter
+    create_alphabet_subdirectories(f"{config.POKEAPI_DIR}/pokemon")
+
 
     # Fetch the game data for each Pokémon
     for pokemon in pokemon_names["results"]:
 
         # If file already exists and is not empty, skip creating file
-        if (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json").exists()) and (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json")):
+        if (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"][0].lower()}/{pokemon["name"]}_data.json").exists()) and (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"][0].lower()}/{pokemon["name"]}_data.json")):
             print(f"json file for {pokemon["name"]} already exists. Skipping {pokemon["name"]}...\n")
         else:
             print(f"Fetching game data on {pokemon["name"]}...")
 
+        # # If file already exists and is not empty, skip creating file
+        # if (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json").exists()) and (Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json")):
+        #     print(f"json file for {pokemon["name"]} already exists. Skipping {pokemon["name"]}...\n")
+        # else:
+        #     print(f"Fetching game data on {pokemon["name"]}...")
+
             try:
                 pokemon_data = call_pokemon_endpoint(pokemon["url"])
-                Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"]}_data.json").write_text(demjson3.encode(pokemon_data, strict = False, compactly = False, indent_amount = 2))
+                Path(f"{config.POKEAPI_DIR}/pokemon/{pokemon["name"][0].lower()}/{pokemon["name"]}_data.json").write_text(demjson3.encode(pokemon_data, strict = False, compactly = False, indent_amount = 2))
                 print(f"{pokemon["name"]} data fetched!!\n")
             except:
                 print(f"Unable to fetch data on {pokemon["name"]}!\n")
