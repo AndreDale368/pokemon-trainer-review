@@ -1,0 +1,116 @@
+{ 
+  "effect_changes" : [  ],
+  "effect_entries" : [ { 
+        "effect" : "Boosts the power of the Pok\u00e9mon's Fire-type moves by 50%.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "short_effect" : "Boosts the power of the Pok\u00e9mon's Fire-type moves by 50%."
+      } ],
+  "flavor_text_entries" : [ { 
+        "flavor_text" : "Boosts the power of the Pok\u00e9mon's Fire-type moves by 50%.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "champions",
+            "url" : "https://pokeapi.co/api/v2/version-group/32/"
+          }
+      } ],
+  "generation" : { 
+      "name" : "generation-ix",
+      "url" : "https://pokeapi.co/api/v2/generation/9/"
+    },
+  "id" : 313,
+  "is_main_series" : true,
+  "name" : "fire-mane",
+  "names" : [ 
+      { 
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "name" : "\u307b\u306e\u304a\u306e\u305f\u3066\u304c\u307f"
+      },
+      { 
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "name" : "\ubd88\uaf43\uc758\uac08\uae30"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "name" : "\u706b\u7130\u9b03\u6bdb"
+      },
+      { 
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "name" : "Crini\u00e8re de Feu"
+      },
+      { 
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "name" : "Flammenm\u00e4hne"
+      },
+      { 
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "name" : "Crin de Fuego"
+      },
+      { 
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "name" : "Pirocriniera"
+      },
+      { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Fire Mane"
+      },
+      { 
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "name" : "\u307b\u306e\u304a\u306e\u305f\u3066\u304c\u307f"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "name" : "\u706b\u7130\u9b03\u6bdb"
+      },
+      { 
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "name" : "Melena de Fuego"
+      }
+    ],
+  "pokemon" : [ { 
+        "is_hidden" : false,
+        "pokemon" : { 
+            "name" : "pyroar-mega",
+            "url" : "https://pokeapi.co/api/v2/pokemon/10295/"
+          },
+        "slot" : 1
+      } ]
+}

@@ -1,0 +1,271 @@
+{ 
+  "effect_changes" : [  ],
+  "effect_entries" : [ 
+      { 
+        "effect" : "Quand Terapagos prend sa Forme Stellaire, il utilise ses pouvoirs cach\u00e9s pour \u00e9liminer tous les effets du m\u00e9t\u00e9o et de terrain, les r\u00e9duisant \u00e0 z\u00e9ro.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "short_effect" : "Tant que Terapagos est dans sa Forme Stellaire, il neutralisera imm\u00e9diatement les effets de m\u00e9t\u00e9o et terrain."
+      },
+      { 
+        "effect" : "When Terapagos changes into its Stellar Form, it uses its hidden powers to eliminate all effects of weather and terrain, reducing them to zero.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "short_effect" : "As soon as Terapagos assumes its Stellar Form, it will immediately neutralize weather and terrain effects. "
+      }
+    ],
+  "flavor_text_entries" : [ 
+      { 
+        "flavor_text" : "\u30c6\u30e9\u30d1\u30b4\u30b9\u304c\u3000\u30b9\u30c6\u30e9\u30d5\u30a9\u30eb\u30e0\u306b\u3000\u306a\u3063\u305f\u3068\u304d\u79d8\u3081\u3089\u308c\u305f\u529b\u3067\u3000\u5929\u6c17\u3068\u3000\u30d5\u30a3\u30fc\u30eb\u30c9\u306e\u5f71\u97ff\u3092\u3000\u3059\u3079\u3066\u3000\u30bc\u30ed\u306b\u3059\u308b\u3002",
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\ud14c\ub77c\ud30c\uace0\uc2a4\uac00 \uc2a4\ud154\ub77c\ud3fc\uc774 \ub418\uc5c8\uc744 \ub54c \uc228\uaca8\uc9c4 \ud798\uc5d0 \uc758\ud574 \ub0a0\uc528\uc640 \ud544\ub4dc\uc758 \uc601\ud5a5\uc744 \ubaa8\ub450 \ubb34\ud6a8\ub85c \ub9cc\ub4e0\ub2e4.",
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u592a\u6a02\u5df4\u6208\u65af\u8b8a\u70ba\u661f\u6676\u5f62\u614b\u6642\uff0c \u860a\u85cf\u5176\u8eab\u7684\u529b\u91cf\u6703\u5c07 \u5929\u6c23\u548c\u5834\u5730\u7684\u5f71\u97ff\u5168\u90e8\u6b78\u96f6\u3002",
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Lorsque Terapagos prend sa Forme Stellaire, il utilise son pouvoir enfoui pour annuler les effets de la m\u00e9t\u00e9o et des champs actifs.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Wenn Terapagos die Stellarform annimmt, eliminiert es dank seiner verborgenen Kr\u00e4fte s\u00e4mtliche Wettereffekte und Felder.",
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Cuando Terapagos adopta la Forma Astral, anula todos los efectos del tiempo atmosf\u00e9rico y de los campos que haya en el terreno gracias a su poder oculto.",
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Quando assume la Forma Astrale, Terapagos azzera tutti gli effetti delle condizioni atmosferiche e lo stato del terreno di lotta grazie al suo potere occulto.",
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "When Terapagos changes into its Stellar Form, it uses its hidden powers to eliminate all effects of weather and terrain, reducing them to zero.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u30c6\u30e9\u30d1\u30b4\u30b9\u304c\u3000\u30b9\u30c6\u30e9\u30d5\u30a9\u30eb\u30e0\u306b\u3000\u306a\u3063\u305f\u3068\u304d\u79d8\u3081\u3089\u308c\u305f\u529b\u3067\u3000\u5929\u6c17\u3068\u3000\u30d5\u30a3\u30fc\u30eb\u30c9\u306e\u5f71\u97ff\u3092\u3000\u3059\u3079\u3066\u3000\u30bc\u30ed\u306b\u3059\u308b\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u592a\u4e50\u5df4\u6208\u65af\u53d8\u4e3a\u661f\u6676\u5f62\u6001\u65f6\uff0c \u8574\u85cf\u5728\u5b83\u8eab\u4e0a\u7684\u529b\u91cf\u4f1a\u5c06 \u5929\u6c14\u548c\u573a\u5730\u7684\u5f71\u54cd\u5168\u90e8\u5f52\u96f6\u3002",
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Cuando Terapagos adopta la Forma Astral, anula todos los efectos del tiempo atmosf\u00e9rico y de los campos que haya en el terreno gracias a su poder oculto.",
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Lorsque Terapagos prend sa Forme Stellaire, il utilise\\nson pouvoir enfoui pour annuler les effets de la m\u00e9t\u00e9o\\net des champs actifs.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "version_group" : { 
+            "name" : "the-indigo-disk",
+            "url" : "https://pokeapi.co/api/v2/version-group/27/"
+          }
+      },
+      { 
+        "flavor_text" : "When Terapagos changes into its Stellar Form, it uses its hidden powers to eliminate all effects of weather and terrain, reducing them to zero.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "the-indigo-disk",
+            "url" : "https://pokeapi.co/api/v2/version-group/27/"
+          }
+      },
+      { 
+        "flavor_text" : "\u30c6\u30e9\u30d1\u30b4\u30b9\u304c\u3000\u30b9\u30c6\u30e9\u30d5\u30a9\u30eb\u30e0\u306b\u3000\u306a\u3063\u305f\u3068\u304d\n\u79d8\u3081\u3089\u308c\u305f\u529b\u3067\u3000\u5929\u6c17\u3068\u3000\u30d5\u30a3\u30fc\u30eb\u30c9\u306e\n\u5f71\u97ff\u3092\u3000\u3059\u3079\u3066\u3000\u30bc\u30ed\u306b\u3059\u308b\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "the-indigo-disk",
+            "url" : "https://pokeapi.co/api/v2/version-group/27/"
+          }
+      }
+    ],
+  "generation" : { 
+      "name" : "generation-ix",
+      "url" : "https://pokeapi.co/api/v2/generation/9/"
+    },
+  "id" : 306,
+  "is_main_series" : true,
+  "name" : "teraform-zero",
+  "names" : [ 
+      { 
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "name" : "\u30bc\u30ed\u30d5\u30a9\u30fc\u30df\u30f3\u30b0"
+      },
+      { 
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "name" : "\uc81c\ub85c\ud3ec\ubc0d"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "name" : "\u6b78\u96f6\u5316\u5883"
+      },
+      { 
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "name" : "T\u00e9raformation 0"
+      },
+      { 
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "name" : "Teraforming Null"
+      },
+      { 
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "name" : "Teraformaci\u00f3n 0"
+      },
+      { 
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "name" : "Zeroformazione"
+      },
+      { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Teraform Zero"
+      },
+      { 
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "name" : "\u30bc\u30ed\u30d5\u30a9\u30fc\u30df\u30f3\u30b0"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "name" : "\u5f52\u96f6\u5316\u5883"
+      },
+      { 
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "name" : "Teraformaci\u00f3n 0"
+      }
+    ],
+  "pokemon" : [ { 
+        "is_hidden" : false,
+        "pokemon" : { 
+            "name" : "terapagos-stellar",
+            "url" : "https://pokeapi.co/api/v2/pokemon/10277/"
+          },
+        "slot" : 1
+      } ]
+}

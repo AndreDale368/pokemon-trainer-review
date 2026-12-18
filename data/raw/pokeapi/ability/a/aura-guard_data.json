@@ -1,0 +1,116 @@
+{ 
+  "effect_changes" : [  ],
+  "effect_entries" : [ { 
+        "effect" : "A Pok\u00e9mon with Aura Guard takes half damage from moves that make contact. Moves affected by Long Reach which make contact will deal regular damage.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "short_effect" : "A Pok\u00e9mon with Aura Guard takes half damage from moves that make contact."
+      } ],
+  "flavor_text_entries" : [ { 
+        "flavor_text" : "A Pok\u00e9mon with Aura Guard takes half damage from moves that make contact. Moves affected by Long Reach which make contact will deal regular damage.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "champions",
+            "url" : "https://pokeapi.co/api/v2/version-group/32/"
+          }
+      } ],
+  "generation" : { 
+      "name" : "generation-ix",
+      "url" : "https://pokeapi.co/api/v2/generation/9/"
+    },
+  "id" : 314,
+  "is_main_series" : true,
+  "name" : "aura-guard",
+  "names" : [ 
+      { 
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "name" : "\u306f\u3069\u3046\u306e\u307c\u3046\u3054"
+      },
+      { 
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "name" : "\ud30c\ub3d9\uc758\ubc29\ud638"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "name" : "\u6ce2\u5c0e\u9632\u8b77"
+      },
+      { 
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "name" : "Aura Protectrice"
+      },
+      { 
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "name" : "Aura-Abwehr"
+      },
+      { 
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "name" : "Aura Protectora"
+      },
+      { 
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "name" : "Ondascudo"
+      },
+      { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Aura Guard"
+      },
+      { 
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "name" : "\u306f\u3069\u3046\u306e\u307c\u3046\u3054"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "name" : "\u6ce2\u5bfc\u9632\u62a4"
+      },
+      { 
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "name" : "Aura Protectora"
+      }
+    ],
+  "pokemon" : [ { 
+        "is_hidden" : false,
+        "pokemon" : { 
+            "name" : "lucario-mega-z",
+            "url" : "https://pokeapi.co/api/v2/pokemon/10310/"
+          },
+        "slot" : 1
+      } ]
+}

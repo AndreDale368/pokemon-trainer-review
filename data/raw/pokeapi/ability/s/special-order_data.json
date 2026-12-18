@@ -1,0 +1,62 @@
+{ 
+  "effect_changes" : [  ],
+  "effect_entries" : [ { 
+        "effect" : "When the Pok\u00e9mon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "short_effect" : "When the Pok\u00e9mon enters a battle, its Sp. Atk stat is boosted by 1 stage."
+      } ],
+  "flavor_text_entries" : [ { 
+        "flavor_text" : "When the Pok\u00e9mon enters a battle, its Sp. Atk stat is boosted by 1 stage.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "champions",
+            "url" : "https://pokeapi.co/api/v2/version-group/32/"
+          }
+      } ],
+  "generation" : { 
+      "name" : "generation-ix",
+      "url" : "https://pokeapi.co/api/v2/generation/9/"
+    },
+  "id" : 315,
+  "is_main_series" : true,
+  "name" : "special-order",
+  "names" : [ { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Special Order"
+      } ],
+  "pokemon" : [ 
+      { 
+        "is_hidden" : false,
+        "pokemon" : { 
+            "name" : "tatsugiri-curly-mega",
+            "url" : "https://pokeapi.co/api/v2/pokemon/10322/"
+          },
+        "slot" : 1
+      },
+      { 
+        "is_hidden" : false,
+        "pokemon" : { 
+            "name" : "tatsugiri-droopy-mega",
+            "url" : "https://pokeapi.co/api/v2/pokemon/10323/"
+          },
+        "slot" : 1
+      },
+      { 
+        "is_hidden" : false,
+        "pokemon" : { 
+            "name" : "tatsugiri-stretchy-mega",
+            "url" : "https://pokeapi.co/api/v2/pokemon/10324/"
+          },
+        "slot" : 1
+      }
+    ]
+}

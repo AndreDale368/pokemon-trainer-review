@@ -1,0 +1,116 @@
+{ 
+  "effect_changes" : [  ],
+  "effect_entries" : [ { 
+        "effect" : "The Pok\u00e9mon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pok\u00e9mon knocks out a target with an attack, its highest stat is boosted by 1 stage.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "short_effect" : "The Pok\u00e9mon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pok\u00e9mon knocks out a target with an attack, its highest stat is boosted by 1 stage."
+      } ],
+  "flavor_text_entries" : [ { 
+        "flavor_text" : "The Pok\u00e9mon floats off the ground, making it immune to Ground-type moves, as well as the Spikes, Toxic Spikes, and Sticky Web statuses. When the Pok\u00e9mon knocks out a target with an attack, its highest stat is boosted by 1 stage.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "champions",
+            "url" : "https://pokeapi.co/api/v2/version-group/32/"
+          }
+      } ],
+  "generation" : { 
+      "name" : "generation-ix",
+      "url" : "https://pokeapi.co/api/v2/generation/9/"
+    },
+  "id" : 312,
+  "is_main_series" : true,
+  "name" : "eelevate",
+  "names" : [ 
+      { 
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "name" : "\u3046\u306a\u304e\u306e\u307c\u308a"
+      },
+      { 
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "name" : "\ucc9c\uc815\ubd80\uc9c0"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "name" : "\u9c3b\u9c3b\u9ad8\u5347"
+      },
+      { 
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "name" : "L\u00e9vitaboost"
+      },
+      { 
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "name" : "Emporwindung"
+      },
+      { 
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "name" : "Impulso Anguila"
+      },
+      { 
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "name" : "Rapidascesa"
+      },
+      { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Eelevate"
+      },
+      { 
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "name" : "\u3046\u306a\u304e\u306e\u307c\u308a"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "name" : "\u9cd7\u9cd7\u9ad8\u5347"
+      },
+      { 
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "name" : "Impulso Anguila"
+      }
+    ],
+  "pokemon" : [ { 
+        "is_hidden" : false,
+        "pokemon" : { 
+            "name" : "eelektross-mega",
+            "url" : "https://pokeapi.co/api/v2/pokemon/10290/"
+          },
+        "slot" : 1
+      } ]
+}

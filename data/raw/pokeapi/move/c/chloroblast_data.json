@@ -1,0 +1,362 @@
+{ 
+  "accuracy" : 95,
+  "contest_combos" : null,
+  "contest_effect" : null,
+  "contest_type" : null,
+  "damage_class" : { 
+      "name" : "special",
+      "url" : "https://pokeapi.co/api/v2/move-damage-class/3/"
+    },
+  "effect_chance" : null,
+  "effect_changes" : [  ],
+  "effect_entries" : [  ],
+  "flavor_text_entries" : [ 
+      { 
+        "flavor_text" : "\u30af\u30ed\u30ed\u30d6\u30e9\u30b9\u30c8\u305b\u3064\u3081\u3044\u3076\u3093",
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\uc5fd\ub85d\uc18c\ub97c \ubaa8\uc740 \ub4a4 \ubc1c\uc0ac\ud558\uc5ec \uacf5\uaca9\ud55c\ub2e4. \uc790\uc2e0\ub3c4 \ub370\ubbf8\uc9c0\ub97c \uc785\ub294\ub2e4. \uc790\uc2e0\uc758 \ud589\ub3d9 \uc21c\uc11c\uac00 \ub2a6\uc5b4\uc9c4\ub2e4.",
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u5c07\u8449\u7da0\u7d20\u51dd\u805a\u8d77\u4f86\u5f8c\u653e\u51fa\u53bb\u9032\u884c\u653b\u64ca\u3002 \u81ea\u5df1\u4e5f\u6703\u53d7\u5230\u50b7\u5bb3\uff0c \u4e14\u6703\u8b93\u81ea\u5df1\u7684\u884c\u52d5\u9806\u5e8f\u5ef6\u5f8c\u3002",
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Le lanceur tire un concentr\u00e9 de chlorophylle sur l\u2019ennemi. Blesse aussi le lanceur, et recule sa position dans l\u2019ordre d\u2019action.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Der Anwender greift mit einer hohen Konzentration von Chlorophyll an, wobei er selbst Schaden erleidet. Danach kommt er langsamer wieder zum Zug.",
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Concentra clorofila y la dispara en forma de rayo, el cual hiere al usuario y hace que sus turnos tarden m\u00e1s en llegar.",
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Chi la usa attacca concentrando della clorofilla per poi lanciarla, ma subisce danni e il suo ordine delle azioni rallenta.",
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "The user launches its amassed chlorophyll to inflict damage on the target. This also damages the user and lowers the user\u2019s action speed.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u8449\u7dd1\u7d20\u3092\u96c6\u7d04\u3057\u3066\u653e\u3061\u653b\u6483\u3059\u308b\u3002\u81ea\u5206\u3082\u30c0\u30e1\u30fc\u30b8\u3092\u53d7\u3051\u308b\u3057\u884c\u52d5\u9806\u304c\u9045\u304f\u306a\u308b\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u5c06\u53f6\u7eff\u7d20\u51dd\u805a\u8d77\u6765\u540e\u653e\u51fa\u53bb\u8fdb\u884c\u653b\u51fb\u3002 \u81ea\u5df1\u4e5f\u4f1a\u53d7\u5230\u4f24\u5bb3\uff0c \u4e14\u4f1a\u8ba9\u81ea\u5df1\u7684\u884c\u52a8\u987a\u5e8f\u5ef6\u540e\u3002",
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Concentra clorofila y la dispara en forma de rayo, el cual hiere al usuario y hace que sus turnos tarden m\u00e1s en llegar.",
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u81ea\u8eab\u306e\u3000\u8449\u7dd1\u7d20\u3092\u3000\u96c6\u7d04\u3057\u653e\u51fa\u3057\u3066\u3000\u653b\u6483\u3059\u308b\u3002\u81ea\u5206\u3082\u3000\u30c0\u30e1\u30fc\u30b8\u3092\u3000\u53d7\u3051\u3066\u3057\u307e\u3046\u3002",
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\uc5fd\ub85d\uc18c\ub97c \ubaa8\uc740 \ub4a4 \ubc1c\uc0ac\ud558\uc5ec \uacf5\uaca9\ud55c\ub2e4. \uc790\uc2e0\ub3c4 \ub370\ubbf8\uc9c0\ub97c \uc785\ub294\ub2e4.",
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u5c07\u81ea\u8eab\u7684\u8449\u7da0\u7d20\u51dd\u805a\u8d77\u4f86\u5f8c \u653e\u51fa\u53bb\u9032\u884c\u653b\u64ca\u3002 \u81ea\u5df1\u4e5f\u6703\u53d7\u5230\u50b7\u5bb3\u3002",
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Le lanceur tire un concentr\u00e9 de sa propre chlorophylle sur la cible, ce qui le blesse \u00e9galement.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Der Anwender greift mit einer hohen Konzentration seines Chlorophylls an, wobei er selbst Schaden erleidet.",
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "El usuario concentra clorofila y la dispara en forma de rayo, pero tambi\u00e9n se hiere a s\u00ed mismo.",
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Il Pok\u00e9mon attacca concentrando la clorofilla nel proprio corpo per poi lanciarla, ma subisce danni.",
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "The user launches its amassed chlorophyll to inflict damage on the target. This also damages the user.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u81ea\u8eab\u306e\u3000\u8449\u7dd1\u7d20\u3092\u3000\u96c6\u7d04\u3057\u653e\u51fa\u3057\u3066\u3000\u653b\u6483\u3059\u308b\u3002\u81ea\u5206\u3082\u3000\u30c0\u30e1\u30fc\u30b8\u3092\u3000\u53d7\u3051\u3066\u3057\u307e\u3046\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u5c06\u81ea\u5df1\u7684\u53f6\u7eff\u7d20\u51dd\u805a\u8d77\u6765\u540e \u653e\u51fa\u53bb\u8fdb\u884c\u653b\u51fb\u3002 \u81ea\u5df1\u4e5f\u4f1a\u53d7\u5230\u4f24\u5bb3\uff0c",
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "El usuario concentra clorofila y la dispara en forma de rayo, pero tambi\u00e9n se hiere a s\u00ed mismo.",
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      }
+    ],
+  "generation" : { 
+      "name" : "generation-viii",
+      "url" : "https://pokeapi.co/api/v2/generation/8/"
+    },
+  "id" : 835,
+  "learned_by_pokemon" : [ { 
+        "name" : "electrode-hisui",
+        "url" : "https://pokeapi.co/api/v2/pokemon/10232/"
+      } ],
+  "machines" : [  ],
+  "meta" : null,
+  "name" : "chloroblast",
+  "names" : [ 
+      { 
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "name" : "\u30af\u30ed\u30ed\u30d6\u30e9\u30b9\u30c8"
+      },
+      { 
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "name" : "\ud074\ub85c\ub85c\ube14\ub77c\uc2a4\ud2b8"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "name" : "\u8449\u7da0\u7206\u9707"
+      },
+      { 
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "name" : "Herblast"
+      },
+      { 
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "name" : "Chlorostrahl"
+      },
+      { 
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "name" : "Clorofil\u00e1ser"
+      },
+      { 
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "name" : "Clorofillaser"
+      },
+      { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Chloroblast"
+      },
+      { 
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "name" : "\u30af\u30ed\u30ed\u30d6\u30e9\u30b9\u30c8"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "name" : "\u53f6\u7eff\u7206\u9707"
+      },
+      { 
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "name" : "Clorofil\u00e1ser"
+      }
+    ],
+  "past_values" : [  ],
+  "power" : 150,
+  "pp" : 5,
+  "priority" : 0,
+  "stat_changes" : [  ],
+  "super_contest_effect" : null,
+  "target" : { 
+      "name" : "selected-pokemon",
+      "url" : "https://pokeapi.co/api/v2/move-target/10/"
+    },
+  "type" : { 
+      "name" : "grass",
+      "url" : "https://pokeapi.co/api/v2/type/12/"
+    }
+}

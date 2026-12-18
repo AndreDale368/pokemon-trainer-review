@@ -1,0 +1,253 @@
+{ 
+  "effect_changes" : [  ],
+  "effect_entries" : [ 
+      { 
+        "effect" : "Force M\u00e9morielle booste une stat particuli\u00e8re, selon la forme d\u2019un Ogerpon T\u00e9racristallis\u00e9.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "short_effect" : "Force M\u00e9morielle booste une stat particuli\u00e8re, selon la forme d\u2019un Ogerpon T\u00e9racristallis\u00e9."
+      },
+      { 
+        "effect" : "Embody Aspect boosts a particular stat, depending on the form of a Terastallized Ogerpon",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "short_effect" : "Embody Aspect boosts a particular stat, depending on the form of a Terastallized Ogerpon"
+      }
+    ],
+  "flavor_text_entries" : [ 
+      { 
+        "flavor_text" : "\u601d\u3044\u51fa\u3092\u3000\u5fc3\u306b\u3000\u5bbf\u3059\u3053\u3068\u3067\u3044\u3057\u305a\u3048\u306e\u3081\u3093\u3092\u3000\u304b\u304c\u3084\u304b\u305b\u81ea\u5206\u306e\u3000\u9632\u5fa1\u3092\u3000\u4e0a\u3052\u308b\u3002",
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\ub9c8\uc74c\uc18d\uc5d0 \uae43\ub4e0 \ucd94\uc5b5\uc758 \ud798\uc73c\ub85c \uc8fc\ucda7\ub3cc\uc758\uac00\uba74\uc744 \ube5b\ub098\uac8c \ud558\uc5ec \uc790\uc2e0\uc758 \ubc29\uc5b4\ub97c \uc62c\ub9b0\ub2e4.",
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u5c07\u56de\u61b6\u6620\u65bc\u5fc3\u4e2d\uff0c \u4f7f\u790e\u77f3\u9762\u5177\u767c\u51fa\u5149\u8f1d\uff0c \u63d0\u9ad8\u81ea\u5df1\u7684\u9632\u79a6\u3002",
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Le Pok\u00e9mon fait briller le Masque de la Pierre en puisant dans ses souvenirs, ce qui augmente sa D\u00e9fense.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Die Erinnerungen, die das Pok\u00e9mon in sich tr\u00e4gt, lassen die Fundamentmaske aufleuchten und erh\u00f6hen seine Verteidigung.",
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Al evocar viejos recuerdos, el Pok\u00e9mon hace brillar la M\u00e1scara Cimiento y aumenta su Defensa.",
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Il Pok\u00e9mon riporta alla mente vecchi ricordi, facendo risplendere la Maschera Fondamenta e aumentando la propria Difesa.",
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "The Pok\u00e9mon\u2019s heart fills with memories, causing the Cornerstone Mask to shine and the Pok\u00e9mon\u2019s Defense stat to be boosted.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u601d\u3044\u51fa\u3092\u3000\u5fc3\u306b\u3000\u5bbf\u3059\u3053\u3068\u3067\u3044\u3057\u305a\u3048\u306e\u3081\u3093\u3092\u3000\u304b\u304c\u3084\u304b\u305b\u81ea\u5206\u306e\u3000\u9632\u5fa1\u3092\u3000\u4e0a\u3052\u308b\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u5c06\u56de\u5fc6\u6620\u4e8e\u5fc3\u4e2d\uff0c \u8ba9\u7840\u77f3\u9762\u5177\u53d1\u51fa\u5149\u8f89\uff0c \u63d0\u9ad8\u81ea\u5df1\u7684\u9632\u5fa1\u3002",
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Al evocar viejos recuerdos, el Pok\u00e9mon hace brillar la M\u00e1scara Cimiento y aumenta su Defensa.",
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "The Pok\u00e9mon's heart fills with memories, causing the Mask to shine and one of the Pok\u00e9mon's stats to be boosted.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "the-teal-mask",
+            "url" : "https://pokeapi.co/api/v2/version-group/26/"
+          }
+      },
+      { 
+        "flavor_text" : "\u601d\u3044\u51fa\u3092 \u5fc3\u306b \u5bbf\u3059\u3053\u3068\u3067\n\u304a\u3081\u3093\u3092 \u304b\u304c\u3084\u304b\u305b\n\u81ea\u5206\u306e \u80fd\u529b\u3092 \u4e0a\u3052\u308b\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "the-teal-mask",
+            "url" : "https://pokeapi.co/api/v2/version-group/26/"
+          }
+      }
+    ],
+  "generation" : { 
+      "name" : "generation-ix",
+      "url" : "https://pokeapi.co/api/v2/generation/9/"
+    },
+  "id" : 303,
+  "is_main_series" : true,
+  "name" : "embody-aspect",
+  "names" : [ 
+      { 
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "name" : "\u304a\u3082\u304b\u3052\u3084\u3069\u3057"
+      },
+      { 
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "name" : "\ucd08\uc0c1\ud22c\uc601"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "name" : "\u9762\u5f71\u8f1d\u6620"
+      },
+      { 
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "name" : "Force M\u00e9morielle"
+      },
+      { 
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "name" : "Erinnerungskraft"
+      },
+      { 
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "name" : "Evocarrecuerdos"
+      },
+      { 
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "name" : "Albergamemorie"
+      },
+      { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Embody Aspect"
+      },
+      { 
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "name" : "\u304a\u3082\u304b\u3052\u3084\u3069\u3057"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "name" : "\u9762\u5f71\u8f89\u6620"
+      },
+      { 
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "name" : "Evocarrecuerdos"
+      }
+    ],
+  "pokemon" : [  ]
+}

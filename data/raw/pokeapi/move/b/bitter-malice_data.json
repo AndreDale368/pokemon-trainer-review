@@ -1,0 +1,368 @@
+{ 
+  "accuracy" : 100,
+  "contest_combos" : null,
+  "contest_effect" : null,
+  "contest_type" : null,
+  "damage_class" : { 
+      "name" : "special",
+      "url" : "https://pokeapi.co/api/v2/move-damage-class/3/"
+    },
+  "effect_chance" : null,
+  "effect_changes" : [  ],
+  "effect_entries" : [  ],
+  "flavor_text_entries" : [ 
+      { 
+        "flavor_text" : "\u3046\u3089\u307f\u3064\u3089\u307f\u305b\u3064\u3081\u3044\u3076\u3093",
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\ub4f1\uace8\uc774 \uc11c\ub298\ud574\uc9c0\ub294 \uc6d0\ub150\uc73c\ub85c \uacf5\uaca9\ud574\uc11c \uc0c1\ub300\ub97c \ub3d9\uc0c1 \uc0c1\ud0dc\ub85c \ub9cc\ub4e4 \ub54c\uac00 \uc788\ub2e4. \uc0c1\ub300\uac00 \uc0c1\ud0dc \uc774\uc0c1\uc778 \uacbd\uc6b0 \uc704\ub825\uc774 2\ubc30\uac00 \ub41c\ub2e4.",
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u7528\u4ee4\u4eba\u6bdb\u9aa8\u609a\u7136\u7684\u6028\u5ff5\u9032\u884c\u653b\u64ca\u3002 \u6709\u6642\u9084\u6703\u8b93\u5c0d\u624b\u9677\u5165\u51cd\u50b7\u72c0\u614b\u3002 \u653b\u64ca\u8655\u65bc\u7570\u5e38\u72c0\u614b\u7684\u5c0d\u624b\u6642\uff0c\u5a01\u529b\u6703\u8b8a\u6210\uff12\u500d\u3002",
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Une ranc\u0153ur glaciale frappe l\u2019ennemi. Peut aussi le geler. La puissance est doubl\u00e9e si la cible souffre d\u2019une alt\u00e9ration de statut.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Angriff mit eiskaltem, schaudererregendem Hass, wodurch das Ziel eventuell Frostbrand erleidet. Doppelt so stark gegen Ziele mit einem Statusproblem.",
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Somete al objetivo a su fr\u00edo rencor, lo que puede dejarlo helado. El da\u00f1o ser\u00e1 doble si este ya sufre un problema de estado.",
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Colpisce con una furia che fa raggelare il sangue nelle vene. Pu\u00f2 assiderare il bersaglio. Se questi \u00e8 affetto da problemi di stato, la potenza della mossa raddoppia.",
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "The user attacks its target with spine-chilling resentment. This may also leave the target with frostbite. This move\u2019s power is doubled if the target has a status condition.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u80cc\u7b4b\u304c\u51cd\u308b\u3088\u3046\u306a\u6028\u5ff5\u3067\u653b\u6483\u3057\u3066\u76f8\u624b\u3092\u3057\u3082\u3084\u3051\u72b6\u614b\u306b\u3059\u308b\u3053\u3068\u3082\u3042\u308b\u3002\u76f8\u624b\u304c\u72b6\u614b\u7570\u5e38\u3060\u3068\u5a01\u529b\u306f\uff12\u500d\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u7528\u4ee4\u4eba\u6bdb\u9aa8\u609a\u7136\u7684\u6028\u5ff5\u8fdb\u884c\u653b\u51fb\u3002 \u6709\u65f6\u8fd8\u4f1a\u8ba9\u5bf9\u624b\u9677\u5165\u51bb\u4f24\u72b6\u6001\u3002 \u653b\u51fb\u5904\u4e8e\u5f02\u5e38\u72b6\u6001\u7684\u5bf9\u624b\u65f6\uff0c\u5a01\u529b\u4f1a\u53d8\u6210\uff12\u500d\u3002",
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "Somete al objetivo a su fr\u00edo rencor, lo que puede dejarlo helado. El da\u00f1o ser\u00e1 doble si este ya sufre un problema de estado.",
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "version_group" : { 
+            "name" : "legends-arceus",
+            "url" : "https://pokeapi.co/api/v2/version-group/24/"
+          }
+      },
+      { 
+        "flavor_text" : "\u80cc\u7b4b\u304c\u3000\u51cd\u308b\u3088\u3046\u306a\u3000\u6028\u5ff5\u3067\u3000\u653b\u6483\u3057\u3066\u76f8\u624b\u306e\u3000\u653b\u6483\u3092\u3000\u3055\u3052\u308b\u3002",
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\ub4f1\uace8\uc774 \uc11c\ub298\ud574\uc9c0\ub294 \uc6d0\ub150\uc73c\ub85c \uacf5\uaca9\ud574\uc11c \uc0c1\ub300\uc758 \uacf5\uaca9\uc744 \ub5a8\uc5b4\ub728\ub9b0\ub2e4.",
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u7528\u4ee4\u4eba\u6bdb\u9aa8\u609a\u7136\u7684\u6028\u5ff5\u9032\u884c\u653b\u64ca\uff0c \u964d\u4f4e\u5c0d\u624b\u7684\u653b\u64ca\u3002",
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Une ranc\u0153ur glaciale frappe la cible et baisse son Attaque.",
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Der Anwender greift mit eiskaltem, schaudererregendem Hass an und senkt dabei den Angriff des Zieles.",
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Ataca al objetivo someti\u00e9ndolo a su fr\u00edo rencor y reduce su Ataque.",
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Il Pok\u00e9mon attacca con una furia che fa raggelare il sangue nelle vene del bersaglio, riducendone l\u2019Attacco.",
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "The user attacks the target with spine-chilling resentment. This also lowers the target\u2019s Attack stat.",
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u80cc\u7b4b\u304c\u3000\u51cd\u308b\u3088\u3046\u306a\u3000\u6028\u5ff5\u3067\u3000\u653b\u6483\u3057\u3066\u76f8\u624b\u306e\u3000\u653b\u6483\u3092\u3000\u3055\u3052\u308b\u3002",
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "\u7528\u4ee4\u4eba\u6bdb\u9aa8\u609a\u7136\u7684\u6028\u5ff5\u8fdb\u884c\u653b\u51fb\u3002 \u4f1a\u964d\u4f4e\u5bf9\u624b\u7684\u653b\u51fb\u3002",
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      },
+      { 
+        "flavor_text" : "Ataca al objetivo someti\u00e9ndolo a su fr\u00edo rencor y reduce su Ataque.",
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "version_group" : { 
+            "name" : "scarlet-violet",
+            "url" : "https://pokeapi.co/api/v2/version-group/25/"
+          }
+      }
+    ],
+  "generation" : { 
+      "name" : "generation-viii",
+      "url" : "https://pokeapi.co/api/v2/generation/8/"
+    },
+  "id" : 841,
+  "learned_by_pokemon" : [ 
+      { 
+        "name" : "zorua-hisui",
+        "url" : "https://pokeapi.co/api/v2/pokemon/10238/"
+      },
+      { 
+        "name" : "zoroark-hisui",
+        "url" : "https://pokeapi.co/api/v2/pokemon/10239/"
+      }
+    ],
+  "machines" : [  ],
+  "meta" : null,
+  "name" : "bitter-malice",
+  "names" : [ 
+      { 
+        "language" : { 
+            "name" : "ja-hrkt",
+            "url" : "https://pokeapi.co/api/v2/language/1/"
+          },
+        "name" : "\u3046\u3089\u307f\u3064\u3089\u307f"
+      },
+      { 
+        "language" : { 
+            "name" : "ko",
+            "url" : "https://pokeapi.co/api/v2/language/3/"
+          },
+        "name" : "\ucc9c\ucd94\uc9c0\ud55c"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hant",
+            "url" : "https://pokeapi.co/api/v2/language/4/"
+          },
+        "name" : "\u51a4\u51a4\u76f8\u5831"
+      },
+      { 
+        "language" : { 
+            "name" : "fr",
+            "url" : "https://pokeapi.co/api/v2/language/5/"
+          },
+        "name" : "C\u0153ur de Ranc\u0153ur"
+      },
+      { 
+        "language" : { 
+            "name" : "de",
+            "url" : "https://pokeapi.co/api/v2/language/6/"
+          },
+        "name" : "Niedertracht"
+      },
+      { 
+        "language" : { 
+            "name" : "es",
+            "url" : "https://pokeapi.co/api/v2/language/7/"
+          },
+        "name" : "Rencor Reprimido"
+      },
+      { 
+        "language" : { 
+            "name" : "it",
+            "url" : "https://pokeapi.co/api/v2/language/8/"
+          },
+        "name" : "Livore"
+      },
+      { 
+        "language" : { 
+            "name" : "en",
+            "url" : "https://pokeapi.co/api/v2/language/9/"
+          },
+        "name" : "Bitter Malice"
+      },
+      { 
+        "language" : { 
+            "name" : "ja",
+            "url" : "https://pokeapi.co/api/v2/language/11/"
+          },
+        "name" : "\u3046\u3089\u307f\u3064\u3089\u307f"
+      },
+      { 
+        "language" : { 
+            "name" : "zh-hans",
+            "url" : "https://pokeapi.co/api/v2/language/12/"
+          },
+        "name" : "\u51a4\u51a4\u76f8\u62a5"
+      },
+      { 
+        "language" : { 
+            "name" : "es-419",
+            "url" : "https://pokeapi.co/api/v2/language/14/"
+          },
+        "name" : "Rencor Reprimido"
+      }
+    ],
+  "past_values" : [  ],
+  "power" : 75,
+  "pp" : 10,
+  "priority" : 0,
+  "stat_changes" : [  ],
+  "super_contest_effect" : null,
+  "target" : { 
+      "name" : "selected-pokemon",
+      "url" : "https://pokeapi.co/api/v2/move-target/10/"
+    },
+  "type" : { 
+      "name" : "ghost",
+      "url" : "https://pokeapi.co/api/v2/type/8/"
+    }
+}
