@@ -78,7 +78,7 @@ def fetch_data(pokeapi_endpoints = ["pokemon", "move", "ability"]):
             if (Path(f"{config.POKEAPI_DIR}/{endpoint}/{page["name"][0].lower()}/{page["name"]}_data.json").exists()) and (Path(f"{config.POKEAPI_DIR}/{endpoint}/{page["name"][0].lower()}/{page["name"]}_data.json")):
                 print(f"json file for {page["name"].upper()} already exists. Skipping {page["name"].upper()}... ({page_count}/{max_count})\n")
             else:
-                print(f"Fetching game data on {page["name"].upper()}... ({page_count + 1}/{max_count})")
+                print(f"Fetching game data on {page["name"].upper()}... ({page_count}/{max_count})")
 
                 try:
                     page_data = call_endpoint(page["url"])
